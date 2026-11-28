@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:23:39.257Z",
+  "updated": "2026-11-28T18:23:42.088Z",
   "stores": [
     {
       "store": "In-transit",
@@ -79,13 +79,13 @@
         {
           "name": "Inside: Water heater off",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
           "name": "Inside: Thermostat off",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
