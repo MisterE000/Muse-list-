@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:23:17.627Z",
+  "updated": "2026-11-28T18:23:21.041Z",
   "stores": [
     {
       "store": "In-transit",
@@ -83,18 +83,6 @@
           "fresh": false
         },
         {
-          "name": "Outside: Both sewer valves closed",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Propane level",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Inside: Thermostat off",
           "qty": "",
           "done": false,
@@ -116,6 +104,18 @@
           "name": "Inside: Bathroom fan off/closed",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Propane level",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
+          "name": "Outside: Both sewer valves closed",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
