@@ -1,18 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:24:55.032Z",
+  "updated": "2026-11-28T18:24:58.609Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
         {
           "name": "Destination in phone",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Water cup refills",
           "qty": "",
           "done": false,
           "fresh": false
@@ -33,6 +27,12 @@
           "name": "Tv stowed",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Water cup refills",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
