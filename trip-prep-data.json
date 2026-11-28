@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:22:17.204Z",
+  "updated": "2026-11-28T18:22:50.901Z",
   "stores": [
     {
       "store": "In-transit",
@@ -77,12 +77,6 @@
       "store": "Before driving",
       "items": [
         {
-          "name": "Outside: Electric wire disconnected & cover closed",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Inside: Water heater off",
           "qty": "",
           "done": false,
@@ -134,6 +128,12 @@
           "name": "Inside: Bathroom fan off/closed",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Outside: Electric wire disconnected & cover closed",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
