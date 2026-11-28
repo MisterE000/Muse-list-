@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:24:02.825Z",
+  "updated": "2026-11-28T18:24:05.791Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Coffee pot seat belt",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Destination in phone",
           "qty": "",
@@ -63,6 +57,12 @@
           "name": "Tv stowed",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Coffee pot seat belt",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
