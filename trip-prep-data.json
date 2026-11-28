@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:23:42.088Z",
+  "updated": "2026-11-28T18:24:02.825Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Unplugged?",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Coffee pot seat belt",
           "qty": "",
@@ -69,6 +63,12 @@
           "name": "Tv stowed",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Unplugged?",
+          "qty": "",
+          "done": true,
           "fresh": false
         }
       ]
