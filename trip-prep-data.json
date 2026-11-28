@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:23:30.604Z",
+  "updated": "2026-11-28T18:23:39.257Z",
   "stores": [
     {
       "store": "In-transit",
@@ -91,7 +91,7 @@
         {
           "name": "Inside: Bathroom fan off/closed",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
