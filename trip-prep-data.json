@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:22:56.187Z",
+  "updated": "2026-11-28T18:23:17.627Z",
   "stores": [
     {
       "store": "In-transit",
@@ -83,12 +83,6 @@
           "fresh": false
         },
         {
-          "name": "Outside: Sewer line holder closed",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Outside: Both sewer valves closed",
           "qty": "",
           "done": false,
@@ -122,6 +116,12 @@
           "name": "Inside: Bathroom fan off/closed",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Outside: Sewer line holder closed",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
