@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:46:28.004Z",
+  "updated": "2026-11-29T23:47:34.097Z",
   "stores": [
     {
       "items": [
@@ -55,12 +55,6 @@
           "done": false,
           "name": "Jelly",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Mustard",
-          "qty": "",
-          "done": false,
           "fresh": false
         },
         {
@@ -157,6 +151,12 @@
           "done": true,
           "name": "Mozzarella",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Mustard",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
