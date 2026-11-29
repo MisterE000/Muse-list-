@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T14:49:59.388Z",
+  "updated": "2026-11-29T14:50:07.485Z",
   "stores": [
     {
       "store": "In-transit",
@@ -19,6 +19,12 @@
         },
         {
           "name": "Countertop",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Sink cabinet",
           "qty": "",
           "done": false,
           "fresh": false
@@ -55,12 +61,6 @@
         },
         {
           "name": "Pans",
-          "qty": "",
-          "done": true,
-          "fresh": false
-        },
-        {
-          "name": "Sink cabinet",
           "qty": "",
           "done": true,
           "fresh": false
