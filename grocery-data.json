@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:39:51.427Z",
+  "updated": "2026-11-29T23:39:59.101Z",
   "stores": [
     {
       "items": [
@@ -130,12 +130,6 @@
           "fresh": false
         },
         {
-          "name": "White vinegar",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Braats",
           "qty": "",
           "done": true,
@@ -211,6 +205,12 @@
           "done": true,
           "name": "White American cheese",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "White vinegar",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
