@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:37:09.206Z",
+  "updated": "2026-11-29T23:39:16.734Z",
   "stores": [
     {
       "items": [
@@ -88,12 +88,6 @@
           "fresh": false
         },
         {
-          "done": false,
-          "name": "Milk 2%",
-          "qty": "1 gallon",
-          "fresh": false
-        },
-        {
           "name": "Mustard",
           "qty": "",
           "done": false,
@@ -175,6 +169,12 @@
           "name": "Cooking spray",
           "qty": "",
           "done": true,
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Milk 2%",
+          "qty": "1 gallon",
           "fresh": false
         },
         {
