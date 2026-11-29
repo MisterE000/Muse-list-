@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:36:14.164Z",
+  "updated": "2026-11-29T23:36:18.313Z",
   "stores": [
     {
       "items": [
@@ -47,12 +47,6 @@
         },
         {
           "name": "Butter",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Charcoal",
           "qty": "",
           "done": false,
           "fresh": false
@@ -215,6 +209,12 @@
         },
         {
           "name": "Braats",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
+          "name": "Charcoal",
           "qty": "",
           "done": true,
           "fresh": false
