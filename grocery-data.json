@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:36:30.665Z",
+  "updated": "2026-11-29T23:36:41.258Z",
   "stores": [
     {
       "items": [
@@ -103,12 +103,6 @@
           "name": "Peanut butter",
           "qty": "",
           "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Pizza crusts",
-          "qty": "",
           "fresh": false
         },
         {
@@ -216,6 +210,12 @@
         {
           "done": true,
           "name": "Mozzarella",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Pizza crusts",
           "qty": "",
           "fresh": false
         }
