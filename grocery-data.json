@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:47:37.485Z",
+  "updated": "2026-11-29T23:48:15.281Z",
   "stores": [
     {
       "items": [
@@ -49,12 +49,6 @@
           "name": "Ham/turkey",
           "qty": "",
           "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Jelly",
-          "qty": "",
           "fresh": false
         },
         {
@@ -126,6 +120,12 @@
         {
           "done": true,
           "name": "Eggs",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Jelly",
           "qty": "",
           "fresh": false
         },
