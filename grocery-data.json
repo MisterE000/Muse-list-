@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:39:16.734Z",
+  "updated": "2026-11-29T23:39:44.408Z",
   "stores": [
     {
       "items": [
@@ -106,12 +106,6 @@
           "fresh": false
         },
         {
-          "name": "Ranch powder",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Rotel",
           "qty": "",
           "done": false,
@@ -193,6 +187,12 @@
           "done": true,
           "name": "Pizza sauce",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Ranch powder",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
