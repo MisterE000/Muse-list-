@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:44:15.497Z",
+  "updated": "2026-11-29T23:46:28.004Z",
   "stores": [
     {
       "items": [
@@ -37,12 +37,6 @@
           "name": "Bug zapper refils",
           "qty": "",
           "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Corned beef hash",
-          "qty": "1 can",
           "fresh": false
         },
         {
@@ -133,6 +127,12 @@
           "name": "Cooking spray",
           "qty": "",
           "done": true,
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Corned beef hash",
+          "qty": "1 can",
           "fresh": false
         },
         {
