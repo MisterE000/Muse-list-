@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:36:51.786Z",
+  "updated": "2026-11-29T23:37:02.932Z",
   "stores": [
     {
       "items": [
@@ -148,12 +148,6 @@
           "fresh": false
         },
         {
-          "name": "Water bottles",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "done": false,
           "name": "White American cheese",
           "qty": "",
@@ -217,6 +211,12 @@
           "done": true,
           "name": "Soy sauce",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Water bottles",
+          "qty": "",
+          "done": true,
           "fresh": false
         }
       ],
