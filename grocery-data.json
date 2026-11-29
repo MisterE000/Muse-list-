@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:37:02.932Z",
+  "updated": "2026-11-29T23:37:06.923Z",
   "stores": [
     {
       "items": [
@@ -148,12 +148,6 @@
           "fresh": false
         },
         {
-          "done": false,
-          "name": "White American cheese",
-          "qty": "",
-          "fresh": false
-        },
-        {
           "name": "White vinegar",
           "qty": "",
           "done": false,
@@ -217,6 +211,12 @@
           "name": "Water bottles",
           "qty": "",
           "done": true,
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "White American cheese",
+          "qty": "",
           "fresh": false
         }
       ],
