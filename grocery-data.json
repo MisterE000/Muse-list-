@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:39:44.408Z",
+  "updated": "2026-11-29T23:39:51.427Z",
   "stores": [
     {
       "items": [
@@ -82,12 +82,6 @@
           "fresh": false
         },
         {
-          "name": "Kleenex",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Mustard",
           "qty": "",
           "done": false,
@@ -161,6 +155,12 @@
         },
         {
           "name": "Cooking spray",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
+          "name": "Kleenex",
           "qty": "",
           "done": true,
           "fresh": false
