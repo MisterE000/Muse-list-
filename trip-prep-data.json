@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-11-29T14:55:54.626Z",
+  "updated": "2026-11-29T14:55:57.628Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Battery charging",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
         {
           "name": "Countertop",
           "qty": "",
@@ -22,6 +16,12 @@
           "qty": "",
           "done": false,
           "fresh": false
+        },
+        {
+          "name": "Battery charging",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Big fannie off",
