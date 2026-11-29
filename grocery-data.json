@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:36:20.890Z",
+  "updated": "2026-11-29T23:36:23.434Z",
   "stores": [
     {
       "items": [
@@ -47,12 +47,6 @@
         },
         {
           "name": "Butter",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Cooking spray",
           "qty": "",
           "done": false,
           "fresh": false
@@ -217,6 +211,12 @@
           "done": true,
           "name": "Coffee filters",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Cooking spray",
+          "qty": "",
+          "done": true,
           "fresh": false
         }
       ],
