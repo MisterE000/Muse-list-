@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T22:38:54.329Z",
+  "updated": "2026-11-29T23:35:28.502Z",
   "stores": [
     {
       "store": "In-transit",
@@ -12,33 +12,33 @@
           "fresh": false
         },
         {
-          "name": "Water cup refills",
+          "name": "Unplugged?",
           "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Pans",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Windows closed",
-          "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
           "name": "Coffee pot seat belt",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
-          "name": "Unplugged?",
+          "name": "Windows closed",
           "qty": "",
-          "done": false,
+          "done": true,
+          "fresh": false
+        },
+        {
+          "name": "Pans",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
+          "name": "Water cup refills",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
