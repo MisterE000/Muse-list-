@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:37:06.923Z",
+  "updated": "2026-11-29T23:37:09.206Z",
   "stores": [
     {
       "items": [
@@ -154,12 +154,6 @@
           "fresh": false
         },
         {
-          "name": "Windshield repair kit",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Braats",
           "qty": "",
           "done": true,
@@ -217,6 +211,12 @@
           "done": true,
           "name": "White American cheese",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Windshield repair kit",
+          "qty": "",
+          "done": true,
           "fresh": false
         }
       ],
