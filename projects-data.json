@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T14:16:55.820Z",
+  "updated": "2026-11-29T14:19:04.402Z",
   "stores": [
     {
       "store": "Top 3 — While Traveling",
@@ -294,11 +294,6 @@
           "done": false
         },
         {
-          "name": "Morning walk distance report",
-          "qty": "November 7 home loop ran about 25 minutes, roughly 2,800 steps estimated.",
-          "done": false
-        },
-        {
           "name": "Watch Griffin Mission 1 Falcon Heavy center core recovery",
           "qty": "Trackers now show Jan 6, 2027 for Griffin Mission 1, but the date remains an unconfirmed placeholder and center core recovery is still unconfirmed.",
           "done": false
@@ -307,6 +302,11 @@
           "name": "Muse weekly usage readings",
           "qty": "Last pre-reset reading was October 28 at 50% of the free weekly limit; no newer cycle reading is recorded.",
           "done": false
+        },
+        {
+          "name": "Morning walk distance report",
+          "qty": "November 7 home loop ran about 25 minutes, roughly 2,800 steps estimated.",
+          "done": true
         },
         {
           "name": "Shared travel journal with Mrs.E",
