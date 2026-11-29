@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T18:30:49.661Z",
+  "updated": "2026-11-29T23:35:55.741Z",
   "stores": [
     {
       "items": [
@@ -34,49 +34,37 @@
     {
       "items": [
         {
-          "name": "Bug zapper refils",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Mustard",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Propane",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
           "name": "Braats",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Bread",
           "qty": "",
           "fresh": false
         },
         {
+          "name": "Bug zapper refils",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
           "name": "Butter",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Charcoal",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Coffee filters",
           "qty": "",
           "fresh": false
@@ -84,17 +72,17 @@
         {
           "name": "Cooking spray",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
           "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Eggs",
           "qty": "",
           "fresh": false
@@ -102,17 +90,17 @@
         {
           "name": "Ground turkey",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
           "name": "Ham/turkey",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Jelly",
           "qty": "",
           "fresh": false
@@ -120,65 +108,77 @@
         {
           "name": "Kleenex",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Milk 2%",
           "qty": "1 gallon",
           "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Mozzarella",
           "qty": "",
           "fresh": false
         },
         {
-          "name": "Peanut butter",
+          "name": "Mustard",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
-          "done": true,
+          "name": "Peanut butter",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
+          "done": false,
           "name": "Pizza crusts",
           "qty": "",
           "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Pizza sauce",
           "qty": "",
           "fresh": false
         },
         {
+          "name": "Propane",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
           "name": "Ranch powder",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
           "name": "Rotel",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Salad",
           "qty": "1 bag",
           "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Soy sauce",
           "qty": "",
           "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "Sweet onions",
           "qty": "",
           "fresh": false
@@ -186,23 +186,23 @@
         {
           "name": "Taco lettuce",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
           "name": "Toilet paper",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
           "name": "Water bottles",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
-          "done": true,
+          "done": false,
           "name": "White American cheese",
           "qty": "",
           "fresh": false
@@ -210,14 +210,14 @@
         {
           "name": "White vinegar",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Windshield repair kit",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         }
       ],
       "store": "Walmart"
