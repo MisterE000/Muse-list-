@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:42:54.322Z",
+  "updated": "2026-11-29T23:44:15.497Z",
   "stores": [
     {
       "items": [
@@ -35,12 +35,6 @@
       "items": [
         {
           "name": "Bug zapper refils",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Butter",
           "qty": "",
           "done": false,
           "fresh": false
@@ -115,6 +109,12 @@
           "done": true,
           "name": "Bread",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Butter",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
