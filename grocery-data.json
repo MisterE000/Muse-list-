@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:52:37.181Z",
+  "updated": "2026-11-29T23:53:43.488Z",
   "stores": [
     {
       "items": [
@@ -47,18 +47,6 @@
         },
         {
           "name": "Propane",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Salad",
-          "qty": "1 bag",
-          "fresh": false
-        },
-        {
-          "name": "Taco lettuce",
           "qty": "",
           "done": false,
           "fresh": false
@@ -179,6 +167,12 @@
         },
         {
           "done": true,
+          "name": "Salad",
+          "qty": "1 bag",
+          "fresh": false
+        },
+        {
+          "done": true,
           "name": "Soy sauce",
           "qty": "",
           "fresh": false
@@ -187,6 +181,12 @@
           "done": true,
           "name": "Sweet onions",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Taco lettuce",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
