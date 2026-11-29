@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:39:59.101Z",
+  "updated": "2026-11-29T23:40:05.032Z",
   "stores": [
     {
       "items": [
@@ -124,12 +124,6 @@
           "fresh": false
         },
         {
-          "name": "Toilet paper",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Braats",
           "qty": "",
           "done": true,
@@ -193,6 +187,12 @@
           "done": true,
           "name": "Soy sauce",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Toilet paper",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
