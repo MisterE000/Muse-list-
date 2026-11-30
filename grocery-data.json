@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:53:43.488Z",
+  "updated": "2026-11-30T00:15:22.000Z",
   "stores": [
     {
       "items": [
@@ -33,6 +33,18 @@
     },
     {
       "items": [
+        {
+          "name": "Canned refried beans",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Bacon",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
         {
           "name": "Bug zapper refils",
           "qty": "",
