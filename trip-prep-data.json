@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29T23:35:28.502Z",
+  "updated": "2026-11-30T13:36:42.474Z",
   "stores": [
     {
       "store": "In-transit",
@@ -8,7 +8,7 @@
         {
           "name": "Destination in phone",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
