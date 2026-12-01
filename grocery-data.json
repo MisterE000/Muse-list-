@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:57:44.202Z",
+  "updated": "2026-12-01T21:57:47.810Z",
   "stores": [
     {
       "items": [
@@ -47,12 +47,6 @@
         },
         {
           "name": "Hot dogs",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Paper towels",
           "qty": "",
           "done": false,
           "fresh": true
@@ -158,6 +152,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "Paper towels",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Peanut butter",
