@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:54:50.446Z",
+  "updated": "2026-12-01T21:55:15.202Z",
   "stores": [
     {
       "items": [
@@ -55,6 +55,12 @@
           "name": "Ham/turkey",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Milk 2%",
+          "qty": "1 gallon",
           "fresh": false
         },
         {
@@ -121,12 +127,6 @@
           "name": "Kleenex",
           "qty": "",
           "done": true,
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Milk 2%",
-          "qty": "1 gallon",
           "fresh": false
         },
         {
