@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:52:23.330Z",
+  "updated": "2026-12-01T22:52:48.140Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Windows closed",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Pans",
           "qty": "",
@@ -63,6 +57,12 @@
           "name": "Countertop",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Windows closed",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
