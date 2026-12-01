@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:10:05.958Z",
+  "updated": "2026-12-01T22:10:08.566Z",
   "stores": [
     {
       "items": [
@@ -34,12 +34,6 @@
     {
       "items": [
         {
-          "name": "Bacon",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
           "name": "Canned refried beans",
           "qty": "",
           "done": false,
@@ -68,6 +62,12 @@
           "name": "Sweet onions",
           "qty": "",
           "fresh": false
+        },
+        {
+          "name": "Bacon",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Braats",
