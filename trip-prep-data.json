@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:52:57.871Z",
+  "updated": "2026-12-01T22:53:00.646Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Vent closed",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Tv stowed",
           "qty": "",
@@ -39,6 +33,12 @@
           "name": "Countertop",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Vent closed",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
