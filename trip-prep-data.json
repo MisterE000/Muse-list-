@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:53:18.841Z",
+  "updated": "2026-12-01T22:53:37.076Z",
   "stores": [
     {
       "store": "In-transit",
@@ -12,15 +12,15 @@
           "fresh": false
         },
         {
-          "name": "Sink cabinet",
+          "name": "Countertop",
           "qty": "",
           "done": false,
           "fresh": false
         },
         {
-          "name": "Countertop",
+          "name": "Sink cabinet",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
