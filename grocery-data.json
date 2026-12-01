@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:17:55.812Z",
+  "updated": "2026-12-01T22:18:01.199Z",
   "stores": [
     {
       "items": [
@@ -33,12 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Hot dogs",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
         {
           "name": "Bug zapper refils",
           "qty": "",
@@ -128,6 +122,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "Hot dogs",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "done": true,
