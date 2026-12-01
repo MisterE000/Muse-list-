@@ -1,10 +1,16 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:53:47.679Z",
+  "updated": "2026-12-01T22:54:24.158Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
+        {
+          "name": "Lock the entry door",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
         {
           "name": "Battery charging",
           "qty": "",
