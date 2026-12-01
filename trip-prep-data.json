@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:52:13.305Z",
+  "updated": "2026-12-01T22:52:16.458Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Destination in phone",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Unplugged?",
           "qty": "",
@@ -81,6 +75,12 @@
           "name": "Countertop",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Destination in phone",
+          "qty": "",
+          "done": true,
           "fresh": false
         }
       ]
