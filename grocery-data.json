@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:10:08.566Z",
+  "updated": "2026-12-01T22:11:33.053Z",
   "stores": [
     {
       "items": [
@@ -35,6 +35,12 @@
       "items": [
         {
           "name": "Canned refried beans",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Chicken breast",
           "qty": "",
           "done": false,
           "fresh": true
