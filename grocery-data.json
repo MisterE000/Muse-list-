@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:56:13.954Z",
+  "updated": "2026-12-01T21:56:33.928Z",
   "stores": [
     {
       "items": [
@@ -221,12 +221,6 @@
         },
         {
           "name": "White vinegar",
-          "qty": "",
-          "done": true,
-          "fresh": false
-        },
-        {
-          "name": "Windshield repair kit",
           "qty": "",
           "done": true,
           "fresh": false
