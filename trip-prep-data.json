@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:54:24.158Z",
+  "updated": "2026-12-01T22:54:27.951Z",
   "stores": [
     {
       "store": "In-transit",
@@ -8,7 +8,7 @@
         {
           "name": "Lock the entry door",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": true
         },
         {
