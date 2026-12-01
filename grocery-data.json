@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:09:29.877Z",
+  "updated": "2026-12-01T22:10:02.455Z",
   "stores": [
     {
       "items": [
@@ -47,12 +47,6 @@
         },
         {
           "name": "Hot dogs",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Shredded cheese",
           "qty": "",
           "done": false,
           "fresh": true
@@ -206,6 +200,12 @@
           "name": "Salad",
           "qty": "1 bag",
           "fresh": false
+        },
+        {
+          "name": "Shredded cheese",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "done": true,
