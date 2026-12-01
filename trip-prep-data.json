@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:52:51.394Z",
+  "updated": "2026-12-01T22:52:54.151Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Water cup refills",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Fridge",
           "qty": "",
@@ -51,6 +45,12 @@
           "name": "Countertop",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Water cup refills",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
