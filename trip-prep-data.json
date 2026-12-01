@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:53:39.829Z",
+  "updated": "2026-12-01T22:53:47.679Z",
   "stores": [
     {
       "store": "In-transit",
@@ -8,7 +8,7 @@
         {
           "name": "Battery charging",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
