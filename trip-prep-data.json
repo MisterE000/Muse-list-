@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:52:16.458Z",
+  "updated": "2026-12-01T22:52:19.982Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Unplugged?",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Coffee pot seat belt",
           "qty": "",
@@ -75,6 +69,12 @@
           "name": "Countertop",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Unplugged?",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
