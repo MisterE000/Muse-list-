@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:52:54.151Z",
+  "updated": "2026-12-01T22:52:57.871Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Fridge",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Vent closed",
           "qty": "",
@@ -45,6 +39,12 @@
           "name": "Countertop",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Fridge",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
