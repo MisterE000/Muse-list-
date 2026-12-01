@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:56:55.773Z",
+  "updated": "2026-12-01T21:57:44.202Z",
   "stores": [
     {
       "items": [
@@ -47,6 +47,12 @@
         },
         {
           "name": "Hot dogs",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Paper towels",
           "qty": "",
           "done": false,
           "fresh": true
