@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:18:01.199Z",
+  "updated": "2026-12-02T15:41:13.177Z",
   "stores": [
     {
       "items": [
@@ -37,18 +37,6 @@
           "name": "Bug zapper refils",
           "qty": "",
           "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Ham/turkey",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Sweet onions",
-          "qty": "",
           "fresh": false
         },
         {
@@ -119,6 +107,12 @@
         },
         {
           "name": "Ground turkey",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
+          "name": "Ham/turkey",
           "qty": "",
           "done": true,
           "fresh": false
@@ -216,6 +210,12 @@
         {
           "done": true,
           "name": "Soy sauce",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Sweet onions",
           "qty": "",
           "fresh": false
         },
