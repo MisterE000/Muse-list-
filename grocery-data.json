@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T15:41:13.177Z",
+  "updated": "2026-12-02T16:17:13.764Z",
   "stores": [
     {
       "items": [
@@ -33,6 +33,12 @@
     },
     {
       "items": [
+        {
+          "name": "Paper towels",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
         {
           "name": "Bug zapper refils",
           "qty": "",
@@ -152,12 +158,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "Paper towels",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "name": "Peanut butter",
