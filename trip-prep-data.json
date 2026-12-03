@@ -1,18 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:51:06.076Z",
+  "updated": "2026-12-03T16:51:20.151Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
         {
           "name": "Water cup refills",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Pans",
           "qty": "",
           "done": false,
           "fresh": false
@@ -39,6 +33,12 @@
           "name": "Destination in phone",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Pans",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
