@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:50:51.421Z",
+  "updated": "2026-12-03T16:50:54.319Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Big fannie off",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Tv stowed",
           "qty": "",
@@ -63,6 +57,12 @@
           "name": "Destination in phone",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Big fannie off",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
