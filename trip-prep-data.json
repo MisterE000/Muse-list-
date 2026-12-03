@@ -1,18 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:51:23.430Z",
+  "updated": "2026-12-03T16:51:26.785Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
         {
           "name": "Water cup refills",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Coffee pot seat belt",
           "qty": "",
           "done": false,
           "fresh": false
@@ -27,6 +21,12 @@
           "name": "Destination in phone",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Coffee pot seat belt",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
