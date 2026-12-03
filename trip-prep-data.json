@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T22:54:27.951Z",
+  "updated": "2026-12-03T16:50:23.606Z",
   "stores": [
     {
       "store": "In-transit",
@@ -8,85 +8,85 @@
         {
           "name": "Lock the entry door",
           "qty": "",
-          "done": true,
-          "fresh": true
+          "done": false,
+          "fresh": false
         },
         {
           "name": "Battery charging",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Countertop",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Sink cabinet",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Big fannie off",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Tv stowed",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Vent closed",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Fridge",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Water cup refills",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Pans",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Windows closed",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Coffee pot seat belt",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Unplugged?",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         },
         {
           "name": "Destination in phone",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": false
         }
       ]
