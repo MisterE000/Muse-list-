@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:50:59.723Z",
+  "updated": "2026-12-03T16:51:02.520Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Vent closed",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Fridge",
           "qty": "",
@@ -51,6 +45,12 @@
           "name": "Destination in phone",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Vent closed",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
