@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:51:26.785Z",
+  "updated": "2026-12-03T16:51:29.404Z",
   "stores": [
     {
       "store": "In-transit",
@@ -12,15 +12,15 @@
           "fresh": false
         },
         {
-          "name": "Unplugged?",
+          "name": "Destination in phone",
           "qty": "",
           "done": false,
           "fresh": false
         },
         {
-          "name": "Destination in phone",
+          "name": "Unplugged?",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
