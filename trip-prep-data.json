@@ -1,18 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:50:36.793Z",
+  "updated": "2026-12-03T16:50:48.329Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
         {
           "name": "Lock the entry door",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Sink cabinet",
           "qty": "",
           "done": false,
           "fresh": false
@@ -75,6 +69,12 @@
           "name": "Destination in phone",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Sink cabinet",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
