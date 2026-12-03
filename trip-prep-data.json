@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:50:54.319Z",
+  "updated": "2026-12-03T16:50:59.723Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Tv stowed",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Vent closed",
           "qty": "",
@@ -57,6 +51,12 @@
           "name": "Destination in phone",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Tv stowed",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
