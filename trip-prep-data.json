@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:51:02.520Z",
+  "updated": "2026-12-03T16:51:06.076Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Fridge",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Water cup refills",
           "qty": "",
@@ -45,6 +39,12 @@
           "name": "Destination in phone",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Fridge",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
