@@ -1,16 +1,10 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:51:50.682Z",
+  "updated": "2026-12-03T16:52:49.858Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
-        {
-          "name": "Water cup refills",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Destination in phone",
           "qty": "",
@@ -21,6 +15,12 @@
           "name": "Sink cabinet",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Water cup refills",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
