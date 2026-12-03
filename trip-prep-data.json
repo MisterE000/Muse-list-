@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T16:52:49.858Z",
+  "updated": "2026-12-03T16:53:16.271Z",
   "stores": [
     {
       "store": "In-transit",
@@ -14,7 +14,7 @@
         {
           "name": "Sink cabinet",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
