@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T00:35:57.378Z",
+  "updated": "2026-12-05T00:35:59.921Z",
   "stores": [
     {
       "items": [
@@ -36,7 +36,7 @@
         {
           "name": "Bacon",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": true
         },
         {
