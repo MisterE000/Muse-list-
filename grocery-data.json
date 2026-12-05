@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T18:17:26.153Z",
+  "updated": "2026-12-05T18:22:31.049Z",
   "stores": [
     {
       "items": [
@@ -33,18 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Canned refried beans",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "done": false,
-          "name": "Salad",
-          "qty": "1 bag",
-          "fresh": false
-        },
         {
           "done": false,
           "name": "Sweet onions",
@@ -80,6 +68,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "Canned refried beans",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Charcoal",
@@ -205,6 +199,12 @@
           "name": "Rotel",
           "qty": "",
           "done": true,
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Salad",
+          "qty": "1 bag",
           "fresh": false
         },
         {
