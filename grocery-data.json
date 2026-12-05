@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T00:37:47.827Z",
+  "updated": "2026-12-05T00:37:59.693Z",
   "stores": [
     {
       "items": [
@@ -61,6 +61,12 @@
           "done": false,
           "name": "Salad",
           "qty": "1 bag",
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Sweet onions",
+          "qty": "",
           "fresh": false
         },
         {
@@ -210,12 +216,6 @@
         {
           "done": true,
           "name": "Soy sauce",
-          "qty": "",
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Sweet onions",
           "qty": "",
           "fresh": false
         },
