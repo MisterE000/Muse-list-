@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-01T18:10:00.000Z",
+ "updated": "2026-12-06T15:55:12.000Z",
  "stores": [
   {
-   "store": "Top 3 — While Traveling",
+   "store": "Top 3 \u2014 While Traveling",
    "items": [
     {
      "name": "WHAT Home automation auto-addressing",
@@ -26,11 +26,11 @@
    ]
   },
   {
-   "store": "RV — Witherwings",
+   "store": "RV \u2014 Witherwings",
    "items": [
     {
      "name": "RV Teensy touchscreen dashboard",
-     "qty": "Ideas stage — board built (Teensy + touchscreen, MRF24J, onboard LM61); not yet installed in the RV.",
+     "qty": "Ideas stage \u2014 board built (Teensy + touchscreen, MRF24J, onboard LM61); not yet installed in the RV.",
      "done": false,
      "fresh": true
     },
@@ -76,7 +76,7 @@
     },
     {
      "name": "DIY thermal deer detector for Witherwings",
-     "qty": "Proof-of-concept path picked: PureThermal Mini Pro JST-SR ($369.95) into Teensy 4.1 USB host; enclosure plan set — thin polyethylene film window for prototype, germanium window for the permanent waterproof mount.",
+     "qty": "Proof-of-concept path picked: PureThermal Mini Pro JST-SR ($369.95) into Teensy 4.1 USB host; enclosure plan set \u2014 thin polyethylene film window for prototype, germanium window for the permanent waterproof mount.",
      "done": false
     },
     {
@@ -86,7 +86,7 @@
     },
     {
      "name": "Variable-speed RV water pump (PWM FET)",
-     "qty": "Butterfly parked — bench idea only, no schedule",
+     "qty": "Butterfly parked \u2014 bench idea only, no schedule",
      "done": false
     },
     {
@@ -122,7 +122,7 @@
    ]
   },
   {
-   "store": "RV Repair — from Trip Prep",
+   "store": "RV Repair \u2014 from Trip Prep",
    "items": [
     {
      "name": "Locate shower leak",
@@ -131,7 +131,7 @@
      "fresh": true
     },
     {
-     "name": "Replace black tank level sensor (always reads full) — Garnet SeeLeveL II external sensor system",
+     "name": "Replace black tank level sensor (always reads full) \u2014 Garnet SeeLeveL II external sensor system",
      "qty": "",
      "done": false,
      "fresh": true
@@ -161,7 +161,7 @@
      "fresh": true
     },
     {
-     "name": "Re-caulk toilet base with proper caulk (not self-leveling) — home job",
+     "name": "Re-caulk toilet base with proper caulk (not self-leveling) \u2014 home job",
      "qty": "Nov 16: self-leveling caulk pulled away under spray; toilet cleared as leak entry, re-caulk is just a fix-up.",
      "done": false,
      "fresh": true
@@ -173,7 +173,13 @@
      "fresh": true
     },
     {
-     "name": "Replace passenger-side propane tank short hose — leak near the valve (other tank fine for now) — home job",
+     "name": "Replace passenger-side propane tank short hose \u2014 leak near the valve (other tank fine for now) \u2014 home job",
+     "qty": "",
+     "done": false,
+     "fresh": true
+    },
+    {
+     "name": "Toaster is broken",
      "qty": "",
      "done": false,
      "fresh": true
@@ -220,7 +226,7 @@
    "items": [
     {
      "name": "PEI flex plate for Ben's Ender 3 V2",
-     "qty": "PEI flex plate upgrade selected; a textured or double-sided 235×235 mm plate still needs finding.",
+     "qty": "PEI flex plate upgrade selected; a textured or double-sided 235\u00d7235 mm plate still needs finding.",
      "done": false
     },
     {
@@ -245,7 +251,7 @@
     },
     {
      "name": "Motor flyback energy capture",
-     "qty": "Back-of-mind idea, parked — bridge rectifier to capacitor, next winding reuses flyback energy.",
+     "qty": "Back-of-mind idea, parked \u2014 bridge rectifier to capacitor, next winding reuses flyback energy.",
      "done": false
     }
    ]
@@ -254,8 +260,8 @@
    "store": "SAFE, Money & Admin",
    "items": [
     {
-     "name": "SAFE Access database — Borrowing Balance auto-refresh fix",
-     "qty": "Parked Oct 16 with refresh lines commented out; revived Nov 15 — workable while traveling, not today.",
+     "name": "SAFE Access database \u2014 Borrowing Balance auto-refresh fix",
+     "qty": "Parked Oct 16 with refresh lines commented out; revived Nov 15 \u2014 workable while traveling, not today.",
      "done": false,
      "fresh": true
     },
@@ -431,7 +437,7 @@
     },
     {
      "name": "Install driverside worklight",
-     "qty": "Worklight mounted and lit — Tina approved the beam.",
+     "qty": "Worklight mounted and lit \u2014 Tina approved the beam.",
      "done": true
     },
     {
@@ -460,7 +466,7 @@
      "done": true
     },
     {
-     "name": "Pick up Tina — Thu Oct 22, 5:00 PM",
+     "name": "Pick up Tina \u2014 Thu Oct 22, 5:00 PM",
      "qty": "The 5:00 PM pickup-Tina reminder was delivered.",
      "done": true
     },
@@ -475,7 +481,7 @@
      "done": true
     },
     {
-     "name": "Joseph Anderson meeting — Fri Oct 23, 5:00 PM",
+     "name": "Joseph Anderson meeting \u2014 Fri Oct 23, 5:00 PM",
      "qty": "The Joseph Anderson meeting is on the SAFEConcepts calendar for today at 5:00 PM with a one-hour reminder set.",
      "done": true
     },
