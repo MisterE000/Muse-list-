@@ -80,41 +80,6 @@
         box-shadow: var(--shadow);
         padding: 20px;
       }
-      /* Flight 15 status */
-      .status-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 16px; }
-      .status-item { background: var(--surface-2); border-radius: 8px; padding: 14px 16px; }
-      .status-item .k { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
-      .status-item .v { font-size: 1.05rem; font-weight: 600; margin: 0; }
-      .status-item .d { font-size: 0.88rem; color: var(--muted); margin: 4px 0 0; }
-      .pill { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: 2px; margin-left: 6px; }
-      .pill-done { background: var(--accent-soft); color: var(--accent-ink); }
-      .pill-wait { background: var(--warn-bg); color: var(--accent-ink); border: 1px solid var(--warn-line); }
-      /* Predictor */
-      .predictor { border-top: 1px solid var(--line); padding-top: 18px; margin-top: 4px; }
-      .predictor label { font-weight: 600; display: block; margin-bottom: 6px; }
-      .predictor .hint { color: var(--muted); font-size: 0.9rem; margin: 0 0 12px; }
-      .predictor-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-      input[type="date"] {
-        font: inherit; font-family: "IBM Plex Mono", ui-monospace, monospace;
-        padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px;
-        background: var(--surface); color: var(--ink); min-height: 44px;
-      }
-      .scenario-btns { display: flex; flex-wrap: wrap; gap: 8px; }
-      .scenario-btns button {
-        font: inherit; font-size: 0.88rem; padding: 8px 12px; min-height: 44px;
-        border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2);
-        color: var(--ink); cursor: pointer;
-      }
-      .scenario-btns button:hover { border-color: var(--accent); color: var(--accent-ink); }
-      .scenario-btns button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); font-weight: 600; }
-      .pred-out { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
-      .pred-cell { border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
-      .pred-cell.mid { border-color: var(--accent); background: var(--accent-soft); }
-      .pred-cell .k { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
-      .pred-cell .date { font-size: 1.25rem; font-weight: 700; margin: 0; }
-      .pred-cell .d { font-size: 0.88rem; color: var(--muted); margin: 3px 0 0; }
-      .pred-note { color: var(--muted); font-size: 0.92rem; margin: 14px 0 0; }
-      .pred-note strong { color: var(--ink); }
       /* Stats strip */
       .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
       .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; box-shadow: var(--shadow); }
@@ -149,7 +114,7 @@
       footer { margin-top: 44px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
       @media (max-width: 720px) {
         main { padding: 20px 14px 48px; }
-        .status-grid, .pred-out, .stats { grid-template-columns: 1fr 1fr; }
+        .stats { grid-template-columns: 1fr 1fr; }
         .notes { grid-template-columns: 1fr; }
         .card { padding: 16px; }
         /* Table becomes stacked cards */
@@ -169,7 +134,7 @@
         .row-note { white-space: normal; }
       }
       @media (max-width: 420px) {
-        .status-grid, .pred-out, .stats { grid-template-columns: 1fr; }
+        .stats { grid-template-columns: 1fr; }
       }
     </style>
   </head>
@@ -180,50 +145,9 @@
         For every Starship flight from Flight 4 through Flight 14, this page lines up the
         <strong>final static fire of the booster</strong>, the <strong>final static fire of the ship</strong>,
         and the <strong>launch</strong> — then measures the gap that matters: the days from
-        <strong>both vehicles done testing</strong> to liftoff. At the bottom, that history is turned
-        into a prediction window for Flight 15.
+        <strong>both vehicles done testing</strong> to liftoff.
       </p>
-      <p class="asof">Historical data compiled from Wikipedia flight reports and NASASpaceFlight coverage, read Oct 26, 2026. Flight 15 status as of the morning of Oct 26, 2026 (America/Indiana/Indianapolis). All dates are local Texas dates (CDT/CST) as reported by the sources.</p>
-
-      <section aria-labelledby="f15-heading">
-        <h2 id="f15-heading">Flight 15: where things stand</h2>
-        <p class="section-sub">Flight 15 flies Booster 22 and Ship 42 from Starbase. One of the two static fires is already in the books — which means the countdown clock this page tracks can't start until Ship 42 fires.</p>
-        <div class="card">
-          <div class="status-grid">
-            <div class="status-item">
-              <p class="k">Booster 22 — final static fire</p>
-              <p class="v">Oct 25, 2026 <span class="pill pill-done">Done</span></p>
-              <p class="d">Full-duration, all 33 engines, confirmed by SpaceX's own post on Oct 25. The booster has since been lifted off the Pad 2 mount.</p>
-            </div>
-            <div class="status-item">
-              <p class="k">Ship 42 — final static fire</p>
-              <p class="v">Not yet <span class="pill pill-wait">Pending</span></p>
-              <p class="d">Ship 42 rolled to Massey's test site on Oct 26 to begin its engine-test campaign. No static fire date has been announced.</p>
-            </div>
-            <div class="status-item">
-              <p class="k">Current planning date</p>
-              <p class="v">NET Nov 8, 2026</p>
-              <p class="d">A planning (CADENA) date, not SpaceX-confirmed. No FAA launch license had been posted as of Oct 26.</p>
-            </div>
-          </div>
-
-          <div class="predictor">
-            <label for="s42date">Predict a launch date</label>
-            <p class="hint">Pick the day you think Ship 42 completes its final static fire. The window below applies the Flights 6–14 pattern — fastest, median, and slowest “both tests done → launch” gaps — starting from whichever fire finishes last (Booster 22's Oct 25 fire is already set).</p>
-            <div class="predictor-row">
-              <input type="date" id="s42date" value="2026-10-30" min="2026-10-26" max="2026-12-31" />
-              <div class="scenario-btns" role="group" aria-label="Quick scenarios">
-                <button type="button" data-scenario="2026-10-28">Fires Oct 28</button>
-                <button type="button" data-scenario="2026-10-30">Fires Oct 30</button>
-                <button type="button" data-scenario="2026-11-02">Fires Nov 2</button>
-                <button type="button" data-scenario="2026-11-05">Fires Nov 5</button>
-              </div>
-            </div>
-            <div class="pred-out" id="predOut" aria-live="polite"></div>
-            <p class="pred-note" id="predNote"></p>
-          </div>
-        </div>
-      </section>
+      <p class="asof">Historical data compiled from Wikipedia flight reports and NASASpaceFlight coverage, read Oct 26, 2026. All dates are local Texas dates (CDT/CST) as reported by the sources.</p>
 
       <section aria-labelledby="pattern-heading">
         <h2 id="pattern-heading">The pattern across 11 flights</h2>
@@ -269,15 +193,11 @@
           </div>
           <div class="card note-card">
             <h3>The two outliers aren't hardware stories</h3>
-            <p><strong>Flight 5 (79 days)</strong> sat stacked-ready while SpaceX waited on the FAA license — the gap was regulatory, not technical. <strong>Flight 4 (62 days)</strong> was the early program moving slower across the board. Neither is a good guide for Flight 15, which is why the predictor uses Flights 6–14.</p>
+            <p><strong>Flight 5 (79 days)</strong> sat stacked-ready while SpaceX waited on the FAA license — the gap was regulatory, not technical. <strong>Flight 4 (62 days)</strong> was the early program moving slower across the board. Neither is a good guide to the recent pattern, which is why the numbers above lean on Flights 6–14.</p>
           </div>
           <div class="card note-card">
             <h3>Scrubs don't move the launch date used here</h3>
             <p>Several flights scrubbed a first attempt — Flight 13 at T−0, Flight 12 at a T−40 s hold, Flight 10 twice (a ground LOX leak, then weather), Flight 8 at T−40 s. The launch date in the table is the day the vehicle <strong>actually lifted off</strong>, so a scrub or two is already baked into these intervals.</p>
-          </div>
-          <div class="card note-card">
-            <h3>What could still break the prediction</h3>
-            <p>The historical window assumes testing finishes cleanly. It does not account for a <strong>failed or repeated Ship 42 static fire</strong>, a long stacking/WDR problem, weather, or the <strong>FAA license</strong>, which had not been posted as of Oct 26. One date also carries a small source disagreement: Flight 14's restack after its Sep 25 destack is pinned only to “by Sep 26–27,” which doesn't affect any interval.</p>
           </div>
         </div>
       </section>
@@ -298,13 +218,12 @@
             <li>Flight 6 — <a href="https://en.wikipedia.org/wiki/Starship_flight_test_6">Wikipedia: Starship flight test 6</a></li>
             <li>Flight 5 — <a href="https://en.wikipedia.org/wiki/Starship_flight_test_5">Wikipedia: Starship flight test 5</a>; NSF, <a href="https://www.nasaspaceflight.com/2024/07/starship-7-30-24/">Ship 30's final firing</a></li>
             <li>Flight 4 — <a href="https://en.wikipedia.org/wiki/Starship_flight_test_4">Wikipedia: Starship flight test 4</a>; NSF, <a href="https://www.nasaspaceflight.com/2024/06/starship-launch-fourth-time/">Starship's fourth flight test</a> (Ship 29's Mar 25/27 fires)</li>
-            <li>Flight 15 status — SpaceX post on X, Oct 25, 2026 (Booster 22 full-duration 33-engine static fire), and Starbase watcher reporting on the Ship 42/43 Massey's moves, Oct 26, 2026.</li>
           </ul>
         </div>
       </section>
 
       <footer>
-        Intervals are whole calendar days (launch date minus static-fire date), computed from the table above. The prediction is a historical-pattern estimate, not a SpaceX announcement — SpaceX had not confirmed a Flight 15 launch date as of Oct 26, 2026.
+        Intervals are whole calendar days (launch date minus static-fire date), computed from the table above.
       </footer>
     </main>
 
@@ -357,9 +276,6 @@
           stacked: "May 15, 2024", stackNote: "final stacking Jun 5",
           launch: "2024-06-06", note: "Initially scheduled Jun 5, pushed a day" }
       ];
-
-      var B22_FIRE = "2026-10-25";      // Booster 22 final static fire (SpaceX, Oct 25 2026)
-      var NET_DATE = "2026-11-08";      // Current CADENA planning date for Flight 15
 
       // ---- Date helpers (parse ISO as a plain calendar date; no timezone drift) ----
       function parseD(iso) {
@@ -466,46 +382,6 @@
         document.getElementById("chart").innerHTML = s;
       })();
 
-      // ---- Flight 15 predictor ----
-      var dateInput = document.getElementById("s42date");
-      var predOut = document.getElementById("predOut");
-      var predNote = document.getElementById("predNote");
-      var scenarioBtns = document.querySelectorAll("[data-scenario]");
-
-      function runPredictor() {
-        var s42 = dateInput.value;
-        scenarioBtns.forEach(function (b) {
-          b.setAttribute("aria-pressed", b.getAttribute("data-scenario") === s42 ? "true" : "false");
-        });
-        if (!s42) { predOut.innerHTML = ""; predNote.textContent = "Pick a date for Ship 42's final static fire to see the window."; return; }
-        var clockStart = s42 > B22_FIRE ? s42 : B22_FIRE;
-        var clockNote = s42 > B22_FIRE
-          ? "Ship 42's fire is the later one, so the clock starts " + fmtShort(clockStart) + "."
-          : "Booster 22's Oct 25 fire is the later one, so the clock starts " + fmtShort(clockStart) + ".";
-        function cell(k, days, d) {
-          var dt = addDays(clockStart, days);
-          return '<div class="pred-cell' + (k === "Median pace" ? " mid" : "") + '"><p class="k">' + k + "</p>" +
-            '<p class="date">' + fmt(dt) + '</p><p class="d">' + d + "</p></div>";
-        }
-        predOut.innerHTML =
-          cell("Fastest recent pace", REC_MIN, "+" + REC_MIN + " days — Flight 13's speed (" + REC_MIN + " d)") +
-          cell("Median pace", REC_MED, "+" + REC_MED + " days — half of Flights 6–14 launched sooner, half later") +
-          cell("Slowest recent pace", REC_MAX, "+" + REC_MAX + " days — Flights 7 and 14's speed (" + REC_MAX + " d)");
-        var netGap = diffDays(B22_FIRE, NET_DATE);
-        predNote.innerHTML = "If Ship 42 finishes on <strong>" + fmtShort(s42) + "</strong>: " + clockNote +
-          " For comparison, the current planning date of <strong>" + fmtShort(NET_DATE) + "</strong> is only " + netGap +
-          " days after Booster 22's fire — as fast as the quickest turnaround in the table (Flight 13's " + REC_MIN +
-          " days) — and it assumes Ship 42's testing is already complete, which it isn't yet. On the historical pattern, treat Nov 8 as the optimistic edge, not the expectation.";
-      }
-      dateInput.addEventListener("change", runPredictor);
-      dateInput.addEventListener("input", runPredictor);
-      scenarioBtns.forEach(function (b) {
-        b.addEventListener("click", function () {
-          dateInput.value = b.getAttribute("data-scenario");
-          runPredictor();
-        });
-      });
-      runPredictor();
     </script>
   </body>
 </html>
