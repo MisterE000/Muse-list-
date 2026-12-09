@@ -142,23 +142,23 @@
     <main>
       <h1>Static fire to liftoff: how long does Starship actually take?</h1>
       <p class="lede">
-        For every Starship flight from Flight 4 through Flight 14, this page lines up the
+        For every Starship flight from Flight 4 through Flight 15, this page lines up the
         <strong>final static fire of the booster</strong>, the <strong>final static fire of the ship</strong>,
         and the <strong>launch</strong> — then measures the gap that matters: the days from
         <strong>both vehicles done testing</strong> to liftoff.
       </p>
-      <p class="asof">Historical data compiled from Wikipedia flight reports and NASASpaceFlight coverage, read Oct 26, 2026. All dates are local Texas dates (CDT/CST) as reported by the sources.</p>
+      <p class="asof">Historical data compiled from Wikipedia flight reports and NASASpaceFlight coverage, read Oct 26, 2026, with Flight 15 added Dec 9, 2026. All dates are local Texas dates (CDT/CST) as reported by the sources.</p>
 
       <section aria-labelledby="pattern-heading">
-        <h2 id="pattern-heading">The pattern across 11 flights</h2>
-        <p class="section-sub">Days from the later of the two final static fires to launch. The recent flights (6–14) cluster tightly; Flights 4 and 5 are the long poles, and Flight 5's 79 days were mostly an FAA licensing wait, not a hardware wait.</p>
+        <h2 id="pattern-heading">The pattern across 12 flights</h2>
+        <p class="section-sub">Days from the later of the two final static fires to launch. The recent flights (6–15) cluster tightly; Flights 4 and 5 are the long poles, and Flight 5's 79 days were mostly an FAA licensing wait, not a hardware wait.</p>
         <div class="stats" id="statsStrip" style="margin-bottom:16px;"></div>
         <div class="card chart-wrap">
           <div id="chart"></div>
           <div class="legend">
-            <span><span class="sw" style="background: var(--bar-recent);"></span>Flights 6–14 (recent pattern)</span>
+            <span><span class="sw" style="background: var(--bar-recent);"></span>Flights 6–15 (recent pattern)</span>
             <span><span class="sw" style="background: var(--bar-outlier);"></span>Flights 4–5 (early program / licensing wait)</span>
-            <span><span class="sw" style="background: transparent; border-left: 2px dashed var(--accent); border-radius: 0; width: 2px; height: 14px; vertical-align: -2px;"></span>Median of Flights 6–14</span>
+            <span><span class="sw" style="background: transparent; border-left: 2px dashed var(--accent); border-radius: 0; width: 2px; height: 14px; vertical-align: -2px;"></span>Median of Flights 6–15</span>
           </div>
         </div>
       </section>
@@ -193,7 +193,7 @@
           </div>
           <div class="card note-card">
             <h3>The two outliers aren't hardware stories</h3>
-            <p><strong>Flight 5 (79 days)</strong> sat stacked-ready while SpaceX waited on the FAA license — the gap was regulatory, not technical. <strong>Flight 4 (62 days)</strong> was the early program moving slower across the board. Neither is a good guide to the recent pattern, which is why the numbers above lean on Flights 6–14.</p>
+            <p><strong>Flight 5 (79 days)</strong> sat stacked-ready while SpaceX waited on the FAA license — the gap was regulatory, not technical. <strong>Flight 4 (62 days)</strong> was the early program moving slower across the board. Neither is a good guide to the recent pattern, which is why the numbers above lean on Flights 6–15.</p>
           </div>
           <div class="card note-card">
             <h3>Scrubs don't move the launch date used here</h3>
@@ -204,9 +204,10 @@
 
       <section aria-labelledby="sources-heading">
         <h2 id="sources-heading">Sources</h2>
-        <p class="section-sub">Every date in the table traces to a Wikipedia flight report and/or a NASASpaceFlight article, read Oct 26, 2026.</p>
+        <p class="section-sub">Every date in the table traces to a Wikipedia flight report and/or a NASASpaceFlight article, read Oct 26, 2026 (Flight 15: Dec 9, 2026).</p>
         <div class="card sources">
           <ul style="margin:0; padding-left:20px;">
+            <li>Flight 15 — <a href="https://en.wikipedia.org/wiki/Starship_flight_15">Wikipedia: Starship flight 15</a>; NSF, <a href="https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/">Starship Flight 15: Booster diverts to ocean, but Ship 42 makes history</a></li>
             <li>Flight 14 — <a href="https://en.wikipedia.org/wiki/Starship_flight_test_14">Wikipedia: Starship flight 14</a>; NSF, <a href="https://www.nasaspaceflight.com/2026/08/ship-41-engine-testing-flight-14/">Ship 41 Completes Engine Testing Ahead of Flight 14</a>; NSF, <a href="https://www.nasaspaceflight.com/2026/09/flight-14-starships-forward-path/">Flight 14's forward path</a> (destack note)</li>
             <li>Flight 13 — <a href="https://en.wikipedia.org/wiki/Starship_flight_test_13">Wikipedia: Starship flight test 13</a>; NSF, <a href="https://www.nasaspaceflight.com/2026/07/booster-20-record-static-fire/">Booster 20 completes record duration Static Fire</a></li>
             <li>Flight 12 — <a href="https://en.wikipedia.org/wiki/Starship_flight_test_12">Wikipedia: Starship flight test 12</a>; NSF, <a href="https://www.nasaspaceflight.com/2026/05/booster-19-33-ship-39-rollout/">Booster 19 fire and Ship 39 rollout</a>; NSF, <a href="https://www.nasaspaceflight.com/2026/04/ship-39-booster-19-static-fire/">Ship 39 and Booster 19 static fires</a></li>
@@ -231,6 +232,10 @@
       // ---- Single source of truth: one row per flight, from the research table ----
       // Dates are ISO (local Texas date as reported). a = launch - later SF, b = launch - booster SF.
       var FLIGHTS = [
+        { flight: 15, booster: "B22",    boosterSF: "2026-10-25", ship: "S42", shipSF: "2026-10-27",
+          shipNote: "6-eng, 60 s (single-eng deorbit fire was Oct 26)", boosterNote: "33-eng, full duration",
+          stacked: "Nov 12, 2026", stackNote: "",
+          launch: "2026-11-13", note: "First ship catch: S42 caught at Pad 2 on Nov 14 after ~22.5 h in orbit; B22 catch called off, diverted to Gulf splashdown" },
         { flight: 14, booster: "B21",    boosterSF: "2026-08-28", ship: "S41", shipSF: "2026-08-21",
           shipNote: "6-eng, 60 s", boosterNote: "33-eng, full duration",
           stacked: "Sep 23, 2026", stackNote: "destacked Sep 25; restacked by Sep 26–27",
@@ -320,10 +325,10 @@
 
       // ---- Stats strip (all numbers computed from FLIGHTS above) ----
       document.getElementById("statsStrip").innerHTML =
-        '<div class="stat"><div class="n">' + REC_MIN + "–" + REC_MAX + ' <small>days</small></div><p class="k">Recent range, Flights 6–14: both tests done → launch</p></div>' +
-        '<div class="stat"><div class="n">' + REC_MED + ' <small>days</small></div><p class="k">Median of Flights 6–14</p></div>' +
+        '<div class="stat"><div class="n">' + REC_MIN + "–" + REC_MAX + ' <small>days</small></div><p class="k">Recent range, Flights 6–15: both tests done → launch</p></div>' +
+        '<div class="stat"><div class="n">' + REC_MED + ' <small>days</small></div><p class="k">Median of Flights 6–15</p></div>' +
         '<div class="stat"><div class="n">' + Math.min.apply(null, FLIGHTS.map(function(f){return f.a;})) + ' <small>days</small></div><p class="k">Fastest ever — Flight 13 (' + fmtShort("2026-07-10") + ' booster fire → ' + fmtShort("2026-07-24") + ' launch)</p></div>' +
-        '<div class="stat"><div class="n">' + B_MIN + "–" + B_MAX + ' <small>days</small></div><p class="k">Booster fire → launch, all 11 flights — too wide to predict from alone</p></div>';
+        '<div class="stat"><div class="n">' + B_MIN + "–" + B_MAX + ' <small>days</small></div><p class="k">Booster fire → launch, all 12 flights — too wide to predict from alone</p></div>';
 
       // ---- Table ----
       var rowsHtml = FLIGHTS.map(function (f) {
@@ -348,7 +353,7 @@
 
       // ---- Chart: horizontal bars of interval (a), hand-built SVG ----
       (function buildChart() {
-        var data = FLIGHTS.slice().sort(function (x, y) { return y.flight - x.flight; }); // 14 at top
+        var data = FLIGHTS.slice().sort(function (x, y) { return y.flight - x.flight; }); // 15 at top
         var maxVal = Math.max.apply(null, FLIGHTS.map(function (f) { return f.a; })); // 79
         var domainMax = Math.ceil((maxVal + 5) / 10) * 10; // 90
         var W = 900, rowH = 34, topPad = 26, bottomPad = 30, leftPad = 86, rightPad = 52;
