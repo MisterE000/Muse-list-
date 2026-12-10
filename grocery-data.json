@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T18:25:51.729Z",
+  "updated": "2026-12-10T18:25:54.714Z",
   "stores": [
     {
       "items": [
@@ -38,18 +38,6 @@
           "qty": "",
           "done": false,
           "fresh": true
-        },
-        {
-          "done": false,
-          "name": "Jelly",
-          "qty": "",
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Sweet onions",
-          "qty": "",
-          "fresh": false
         },
         {
           "name": "7-up",
@@ -148,6 +136,12 @@
           "fresh": true
         },
         {
+          "done": true,
+          "name": "Jelly",
+          "qty": "",
+          "fresh": false
+        },
+        {
           "name": "Ketchup",
           "qty": "",
           "done": true,
@@ -240,6 +234,12 @@
         {
           "done": true,
           "name": "Soy sauce",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Sweet onions",
           "qty": "",
           "fresh": false
         },
