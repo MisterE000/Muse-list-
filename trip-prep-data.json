@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "updated": "2026-12-10T21:37:04.093Z",
+  "updated": "2026-12-10T21:37:19.727Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
         {
-          "name": "Battery charging",
+          "name": "Destination in phone",
           "qty": "",
           "done": false,
           "fresh": false
         },
         {
-          "name": "Destination in phone",
+          "name": "Battery charging",
           "qty": "",
-          "done": false,
+          "done": true,
           "fresh": false
         },
         {
