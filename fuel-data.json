@@ -1,17 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-10T01:53:52.912Z",
+  "updated": "2026-12-10T15:36:32.000Z",
   "entries": [
-    {
-      "date": "2026-12-07",
-      "gallons": 26.049,
-      "id": "seed-2026-12-07-27492",
-      "isNote": false,
-      "isTripEnd": false,
-      "notes": "",
-      "odometer": 27492,
-      "price": 71.87
-    },
     {
       "id": "emxgwldzu1zq",
       "date": "2026-12-10",
@@ -20,6 +10,1196 @@
       "price": 0,
       "notes": "D&f tugaloo park",
       "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "seed-2026-12-07-27492",
+      "date": "2026-12-07",
+      "odometer": 27492,
+      "gallons": 26.049,
+      "price": 71.87,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1796539126762",
+      "date": "2026-12-06",
+      "odometer": 27224,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dump tanks @ tugaloo. Fresh still full",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1796487392567",
+      "date": "2026-12-05",
+      "odometer": 27221,
+      "gallons": 24.556,
+      "price": 76.1,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1796408496869",
+      "date": "2026-12-04",
+      "odometer": 26979,
+      "gallons": 32.123,
+      "price": 95.37,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1796219904513",
+      "date": "2026-12-02",
+      "odometer": 26661,
+      "gallons": 24.625,
+      "price": 70.4,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1796247631054",
+      "date": "2026-12-01",
+      "odometer": 26445,
+      "gallons": 0,
+      "price": 0,
+      "notes": "D&f ms welcome rest stop",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1796002822716",
+      "date": "2026-11-30",
+      "odometer": 26444,
+      "gallons": 0,
+      "price": 0,
+      "notes": "1hour traffic jam",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1795994556721",
+      "date": "2026-11-29",
+      "odometer": 26420,
+      "gallons": 29.299,
+      "price": 84.94,
+      "notes": "Lafayette, la",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1795900587184",
+      "date": "2026-11-28",
+      "odometer": 26136,
+      "gallons": 25.716,
+      "price": 70.6,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1795962025633",
+      "date": "2026-11-27",
+      "odometer": 26000,
+      "gallons": 0,
+      "price": 0,
+      "notes": "D&f @Yolanda",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1795210428731",
+      "date": "2026-11-20",
+      "odometer": 25906,
+      "gallons": 15.855,
+      "price": 42.79,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1795038698745",
+      "date": "2026-11-18",
+      "odometer": 25744,
+      "gallons": 17.692,
+      "price": 56.6,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794878488459",
+      "date": "2026-11-17",
+      "odometer": 25581,
+      "gallons": 18.563,
+      "price": 57.71,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794776854435",
+      "date": "2026-11-15",
+      "odometer": 25424,
+      "gallons": 15.616,
+      "price": 48.08,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794622223222",
+      "date": "2026-11-14",
+      "odometer": 25271,
+      "gallons": 18.453,
+      "price": 59.03,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794440057433",
+      "date": "2026-11-11",
+      "odometer": 25089,
+      "gallons": 25.497,
+      "price": 78.76,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794342686303",
+      "date": "2026-11-10",
+      "odometer": 24813,
+      "gallons": 26.407,
+      "price": 88.17,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794274104357",
+      "date": "2026-11-10",
+      "odometer": 24541,
+      "gallons": 34.426,
+      "price": 99.11,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794192365233",
+      "date": "2026-11-09",
+      "odometer": 24182,
+      "gallons": 21.032,
+      "price": 71.49,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1794172463113",
+      "date": "2026-11-08",
+      "odometer": 23947,
+      "gallons": 23.382,
+      "price": 70.12,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1793991140194",
+      "date": "2026-11-08",
+      "odometer": 23705,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Boca chica flight 15.",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1792274478479",
+      "date": "2026-10-17",
+      "odometer": 23704,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Oil change.",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791815102686",
+      "date": "2026-10-12",
+      "odometer": 23701,
+      "gallons": 35.5,
+      "price": 138.77,
+      "notes": "Back from Connecticut ",
+      "isNote": false,
+      "isTripEnd": true
+    },
+    {
+      "id": "1791754236947",
+      "date": "2026-10-11",
+      "odometer": 23697,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Home ",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791657963975",
+      "date": "2026-10-10",
+      "odometer": 23314,
+      "gallons": 27.308,
+      "price": 89.82,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791485739149",
+      "date": "2026-10-08",
+      "odometer": 23022,
+      "gallons": 23.313,
+      "price": 101.62,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791380054024",
+      "date": "2026-10-07",
+      "odometer": 22770,
+      "gallons": 18.435,
+      "price": 84.78,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791239200323",
+      "date": "2026-10-05",
+      "odometer": 22597,
+      "gallons": 24.55,
+      "price": 117.82,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791291498452",
+      "date": "2026-10-05",
+      "odometer": 22500,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Generator for 15 min",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791196881272",
+      "date": "2026-10-04",
+      "odometer": 22400,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1791050830011",
+      "date": "2026-10-03",
+      "odometer": 22373,
+      "gallons": 23.274,
+      "price": 107.04,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1790966166215",
+      "date": "2026-10-02",
+      "odometer": 22129,
+      "gallons": 23.271,
+      "price": 90.73,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1790979958563",
+      "date": "2026-09-30",
+      "odometer": 22000,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1790522402285",
+      "date": "2026-09-27",
+      "odometer": 21889,
+      "gallons": 21.094,
+      "price": 90.68,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1790452608191",
+      "date": "2026-09-26",
+      "odometer": 21681,
+      "gallons": 16.229,
+      "price": 67.5,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1790285884922",
+      "date": "2026-09-24",
+      "odometer": 21525,
+      "gallons": 16.584,
+      "price": 72.95,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1790202434080",
+      "date": "2026-09-23",
+      "odometer": 21378,
+      "gallons": 29.698,
+      "price": 125,
+      "notes": "Pump stopped ",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1790201023868",
+      "date": "2026-09-23",
+      "odometer": 21367,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1789851916626",
+      "date": "2026-09-19",
+      "odometer": 21071,
+      "gallons": 17.861,
+      "price": 75,
+      "notes": "Pump stopped short",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1789851968830",
+      "date": "2026-09-19",
+      "odometer": 21000,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf ",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1789780537900",
+      "date": "2026-09-19",
+      "odometer": 20869,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Campground.",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1789759085632",
+      "date": "2026-09-18",
+      "odometer": 20869,
+      "gallons": 26.485,
+      "price": 120.75,
+      "notes": "Near akron. Secret price 4.25. actually 4.55",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1789590581222",
+      "date": "2026-09-16",
+      "odometer": 20605,
+      "gallons": 15.46,
+      "price": 61.82,
+      "notes": "TA Near Dayton Ohio.",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1789575172850",
+      "date": "2026-09-16",
+      "odometer": 20491,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Trip to Connecticut start",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1788106648930",
+      "date": "2026-08-30",
+      "odometer": 20422,
+      "gallons": 29.146,
+      "price": 87.7,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": true
+    },
+    {
+      "id": "1788027152571",
+      "date": "2026-08-29",
+      "odometer": 20127,
+      "gallons": 24.311,
+      "price": 91.39,
+      "notes": "Sams",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787944419271",
+      "date": "2026-08-28",
+      "odometer": 19894,
+      "gallons": 23.76,
+      "price": 99.29,
+      "notes": "Accidentally got no ethanol ",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787926618254",
+      "date": "2026-08-28",
+      "odometer": 19660,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Generator 2 hours ",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787926598405",
+      "date": "2026-08-27",
+      "odometer": 19659,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787709197997",
+      "date": "2026-08-26",
+      "odometer": 19658,
+      "gallons": 26.965,
+      "price": 105.14,
+      "notes": "Near shorview",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787599075698",
+      "date": "2026-08-24",
+      "odometer": 19542,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787528054633",
+      "date": "2026-08-23",
+      "odometer": 19379,
+      "gallons": 23.385,
+      "price": 90.94,
+      "notes": "Way after canada ",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787442075581",
+      "date": "2026-08-22",
+      "odometer": 19137,
+      "gallons": 25.805,
+      "price": 105.77,
+      "notes": "After canada",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787363328879",
+      "date": "2026-08-22",
+      "odometer": 18853,
+      "gallons": 24.201,
+      "price": 99.2,
+      "notes": "Before canada",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787333718256",
+      "date": "2026-08-21",
+      "odometer": 18599,
+      "gallons": 18.352,
+      "price": 73.39,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787239536078",
+      "date": "2026-08-20",
+      "odometer": 18474,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787184425801",
+      "date": "2026-08-20",
+      "odometer": 18473,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Lake Elmo campground ",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1787179918650",
+      "date": "2026-08-19",
+      "odometer": 18472,
+      "gallons": 23.261,
+      "price": 100,
+      "notes": "Pump auto stopped",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786998968242",
+      "date": "2026-08-17",
+      "odometer": 18218,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Fridley visitor parking west most spot. Tree reduces afternoon heat.",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786912040002",
+      "date": "2026-08-16",
+      "odometer": 18217,
+      "gallons": 22.733,
+      "price": 87.73,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786890681909",
+      "date": "2026-08-16",
+      "odometer": 18213,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Stated clear lake State Park in Iowa. Dnf.",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786823392210",
+      "date": "2026-08-15",
+      "odometer": 17983,
+      "gallons": 23.41,
+      "price": 85.42,
+      "notes": "Iowa state line\nE-15 fuel sams",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786744570130",
+      "date": "2026-08-14",
+      "odometer": 17736,
+      "gallons": 18.306,
+      "price": 64.97,
+      "notes": "Before leaving Indiana.",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786669291893",
+      "date": "2026-08-14",
+      "odometer": 17625,
+      "gallons": 0,
+      "price": 0,
+      "notes": "The vent was partially open slightly during previous rain but no rain came in. Afterwards the vent closed okay. Traveling from Columbus to Indy at Indy the event would not open. Opened it manually. 5 minutes later I tried the remote again and it suddenly started working.",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786664549586",
+      "date": "2026-08-13",
+      "odometer": 17613,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Start for Minnesota ",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1786578215665",
+      "date": "2026-08-12",
+      "odometer": 17613,
+      "gallons": 0,
+      "price": 0,
+      "notes": "New steps.  Travel to shore view Minnesota ",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1779566317831",
+      "date": "2026-05-23",
+      "odometer": 17562,
+      "gallons": 24.763,
+      "price": 93.24,
+      "notes": "Bargersville",
+      "isNote": false,
+      "isTripEnd": true
+    },
+    {
+      "id": "1779491724010",
+      "date": "2026-05-22",
+      "odometer": 17337,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Generator. 2 hrs.",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1779316076419",
+      "date": "2026-05-20",
+      "odometer": 17336,
+      "gallons": 25.77,
+      "price": 128.82,
+      "notes": "Illinois ",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1779391610138",
+      "date": "2026-05-20",
+      "odometer": 17336,
+      "gallons": 0,
+      "price": 0,
+      "notes": "D n f",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1778882415774",
+      "date": "2026-05-15",
+      "odometer": 17091,
+      "gallons": 20.82,
+      "price": 94.69,
+      "notes": "Ottoea,il.",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1778774177577",
+      "date": "2026-05-14",
+      "odometer": 16871,
+      "gallons": 21.34,
+      "price": 93.04,
+      "notes": "To chicago.",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1776118954077",
+      "date": "2026-04-13",
+      "odometer": 16674,
+      "gallons": 21.87,
+      "price": 82.42,
+      "notes": "Indy, Kokomo,Fort harrison",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1781952281876",
+      "date": "2026-04-11",
+      "odometer": 16451,
+      "gallons": 0,
+      "price": 0,
+      "notes": "--- oil change -----",
+      "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "1775961720461",
+      "date": "2026-01-10",
+      "odometer": 16230,
+      "gallons": 20.05,
+      "price": 45.49,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1775961672289",
+      "date": "2026-01-10",
+      "odometer": 16059,
+      "gallons": 25.22,
+      "price": 57.73,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1775961588643",
+      "date": "2026-01-08",
+      "odometer": 15817,
+      "gallons": 27.25,
+      "price": 59.92,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1775961487813",
+      "date": "2026-01-07",
+      "odometer": 15565,
+      "gallons": 24.39,
+      "price": 52.4,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768494609480",
+      "date": "2026-01-01",
+      "odometer": 15140,
+      "gallons": 17.4,
+      "price": 38.26,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768494496068",
+      "date": "2025-12-31",
+      "odometer": 14960,
+      "gallons": 18.68,
+      "price": 39.77,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768494428513",
+      "date": "2025-12-30",
+      "odometer": 14763,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768494338936",
+      "date": "2025-12-29",
+      "odometer": 14762,
+      "gallons": 20.75,
+      "price": 49.99,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768494288864",
+      "date": "2025-12-28",
+      "odometer": 14555,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768494123639",
+      "date": "2025-12-28",
+      "odometer": 14554,
+      "gallons": 17.18,
+      "price": 35.72,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768493644931",
+      "date": "2025-12-28",
+      "odometer": 14328,
+      "gallons": 16.39,
+      "price": 39,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768493544741",
+      "date": "2025-12-27",
+      "odometer": 14143,
+      "gallons": 16.65,
+      "price": 46.27,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768493486775",
+      "date": "2025-12-26",
+      "odometer": 13967,
+      "gallons": 18.15,
+      "price": 53.71,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768493435602",
+      "date": "2025-12-24",
+      "odometer": 13776,
+      "gallons": 25.38,
+      "price": 75.11,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361724400",
+      "date": "2025-12-23",
+      "odometer": 13548,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f&gen 3hr",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361684185",
+      "date": "2025-12-22",
+      "odometer": 13547,
+      "gallons": 1,
+      "price": 1,
+      "notes": "Gen 4hr",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361631990",
+      "date": "2025-12-21",
+      "odometer": 13546,
+      "gallons": 17.26,
+      "price": 50.21,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361564522",
+      "date": "2025-12-19",
+      "odometer": 13378,
+      "gallons": 23.16,
+      "price": 61.82,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361513394",
+      "date": "2025-12-19",
+      "odometer": 13163,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361458001",
+      "date": "2025-12-18",
+      "odometer": 13162,
+      "gallons": 1,
+      "price": 1,
+      "notes": "Gen 4hr",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361324636",
+      "date": "2025-12-15",
+      "odometer": 13160,
+      "gallons": 23.73,
+      "price": 66.16,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361266574",
+      "date": "2025-12-14",
+      "odometer": 12937,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f campground",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361200956",
+      "date": "2025-12-13",
+      "odometer": 12936,
+      "gallons": 26.65,
+      "price": 82.58,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361107925",
+      "date": "2025-12-13",
+      "odometer": 12682,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768360977002",
+      "date": "2025-12-10",
+      "odometer": 12681,
+      "gallons": 14.87,
+      "price": 40.89,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768361058999",
+      "date": "2025-12-10",
+      "odometer": 12545,
+      "gallons": 18.89,
+      "price": 56.84,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768360897844",
+      "date": "2025-12-09",
+      "odometer": 12362,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768360864516",
+      "date": "2025-12-07",
+      "odometer": 12361,
+      "gallons": 26.07,
+      "price": 64.63,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768360722207",
+      "date": "2025-12-07",
+      "odometer": 12073,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f&gen3hr",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768360657205",
+      "date": "2025-12-06",
+      "odometer": 12072,
+      "gallons": 23.79,
+      "price": 59.45,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768360592925",
+      "date": "2025-12-04",
+      "odometer": 11823,
+      "gallons": 20.3,
+      "price": 55.25,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768264605009",
+      "date": "2025-12-02",
+      "odometer": 11635,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768264538595",
+      "date": "2025-12-01",
+      "odometer": 11634,
+      "gallons": 18.38,
+      "price": 48.13,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768264460066",
+      "date": "2025-11-30",
+      "odometer": 11463,
+      "gallons": 32.41,
+      "price": 72.89,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768264366632",
+      "date": "2025-11-29",
+      "odometer": 11177,
+      "gallons": 1,
+      "price": 1,
+      "notes": "D&f",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768264243022",
+      "date": "2025-11-27",
+      "odometer": 11176,
+      "gallons": 17.79,
+      "price": 45.18,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768264148836",
+      "date": "2025-11-23",
+      "odometer": 11009,
+      "gallons": 21.21,
+      "price": 54.28,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768263940052",
+      "date": "2025-11-20",
+      "odometer": 10791,
+      "gallons": 16.13,
+      "price": 42.88,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768263873349",
+      "date": "2025-11-17",
+      "odometer": 10665,
+      "gallons": 19.75,
+      "price": 51.34,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768263787366",
+      "date": "2025-11-16",
+      "odometer": 10465,
+      "gallons": 35.07,
+      "price": 77.86,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768258031580",
+      "date": "2025-11-15",
+      "odometer": 10131,
+      "gallons": 22.58,
+      "price": 51.47,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768226274629",
+      "date": "2025-11-13",
+      "odometer": 9901,
+      "gallons": 21.36,
+      "price": 55.52,
+      "notes": "Gas",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768226091616",
+      "date": "2025-11-09",
+      "odometer": 9723,
+      "gallons": 21.82,
+      "price": 51.47,
+      "notes": "Gas",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768225912368",
+      "date": "2025-11-08",
+      "odometer": 9492,
+      "gallons": 17.99,
+      "price": 41.19,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "1768225585482",
+      "date": "2025-11-08",
+      "odometer": 9304,
+      "gallons": 1,
+      "price": 1,
+      "notes": "Start of trip. Chattanooga TN for Cummins.",
+      "isNote": false,
       "isTripEnd": false
     }
   ]
