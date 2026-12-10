@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T22:40:51.524Z",
+  "updated": "2026-12-10T22:50:34.822Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1189,6 +1189,16 @@
       "gallons": 1,
       "price": 1,
       "notes": "Start of trip. Chattanooga TN for Cummins.",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxi5hi6p4q1",
+      "date": "2026-12-10",
+      "odometer": 27751,
+      "gallons": 26.764,
+      "price": 73.57,
+      "notes": "Agusta,ga",
       "isNote": false,
       "isTripEnd": false
     }
