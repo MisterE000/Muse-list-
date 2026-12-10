@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T18:16:18.426Z",
+  "updated": "2026-12-10T18:16:21.636Z",
   "stores": [
     {
       "items": [
@@ -33,12 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Canned refried beans",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
         {
           "name": "Hot dogs",
           "qty": "",
@@ -110,6 +104,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "Canned refried beans",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Charcoal",
