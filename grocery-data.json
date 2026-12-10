@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T15:45:51.165Z",
+  "updated": "2026-12-10T15:46:10.477Z",
   "stores": [
     {
       "items": [
@@ -85,12 +85,6 @@
           "done": false,
           "name": "Sweet onions",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Toilet paper",
-          "qty": "",
-          "done": false,
           "fresh": false
         },
         {
