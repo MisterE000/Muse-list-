@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T15:45:30.156Z",
+  "updated": "2026-12-10T15:45:51.165Z",
   "stores": [
     {
       "items": [
@@ -35,6 +35,12 @@
       "items": [
         {
           "name": "7-up",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Canned refried beans",
           "qty": "",
           "done": false,
           "fresh": true
@@ -110,12 +116,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "Canned refried beans",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "name": "Charcoal",
