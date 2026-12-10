@@ -16,8 +16,9 @@
   h2 { font-size: 1.2em; border-bottom: 2px solid #2a7ae2; padding-bottom: 4px; margin-top: 28px; }
   .note { background: #f0f6ff; border-left: 4px solid #2a7ae2; padding: 8px 12px; margin: 8px 0; font-size: 0.95em; }
   ul { list-style: none; padding-left: 0; }
-  li.item { padding: 6px 0; border-bottom: 1px solid #eee; display: flex; gap: 8px; align-items: center; }
-  li.item input[type=checkbox] { transform: scale(1.3); flex: none; }
+  li.item { padding: 10px 0; border-bottom: 1px solid #eee; display: flex; gap: 8px; align-items: center; cursor: pointer; touch-action: manipulation; }
+  li.item input[type=checkbox] { transform: scale(1.5); flex: none; }
+  button, input { touch-action: manipulation; }
   li.item .name { flex: 1; }
   li.item.done .name { text-decoration: line-through; color: #999; }
   .qty { color: #666; font-size: 0.9em; white-space: nowrap; }
@@ -400,6 +401,12 @@ function render() {
       cb.checked = item.done;
       cb.setAttribute("aria-label", "Bought: " + item.name);
       cb.addEventListener("change", function () {
+        mutate({ type: "done", store: section.store, name: item.name, done: cb.checked });
+      });
+      li.addEventListener("click", function (e) {
+        if (e.target === cb) return;
+        if (e.target && e.target.closest && e.target.closest("button")) return;
+        cb.checked = !cb.checked;
         mutate({ type: "done", store: section.store, name: item.name, done: cb.checked });
       });
       li.appendChild(cb);
