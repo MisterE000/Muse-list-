@@ -1,17 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-12-10T15:36:32.000Z",
+  "updated": "2026-12-10T22:40:51.524Z",
   "entries": [
-    {
-      "id": "emxgwldzu1zq",
-      "date": "2026-12-10",
-      "odometer": 27491,
-      "gallons": 0,
-      "price": 0,
-      "notes": "D&f tugaloo park",
-      "isNote": true,
-      "isTripEnd": false
-    },
     {
       "id": "seed-2026-12-07-27492",
       "date": "2026-12-07",
