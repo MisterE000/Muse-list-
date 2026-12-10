@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T15:46:26.343Z",
+  "updated": "2026-12-10T15:47:56.432Z",
   "stores": [
     {
       "items": [
@@ -77,6 +77,12 @@
         },
         {
           "done": false,
+          "name": "Eggs",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": false,
           "name": "Jelly",
           "qty": "",
           "fresh": false
@@ -145,12 +151,6 @@
           "done": true,
           "name": "Corned beef hash",
           "qty": "1 can",
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Eggs",
-          "qty": "",
           "fresh": false
         },
         {
