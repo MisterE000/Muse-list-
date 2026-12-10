@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuel Log — Witherwings</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 12px; color: #222; background: #fff; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 1.4em; margin: 4px 0 2px 0; }
+  .sub { color: #666; margin: 0 0 10px 0; }
+  .sync { background: #eef7ee; border-left: 4px solid #3a9a4e; padding: 8px 12px; margin: 8px 0; font-size: 0.95em; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .sync span { flex: 1; min-width: 200px; }
+  .sync button { font-size: 0.95em; padding: 6px 12px; border: 1px solid #3a9a4e; background: #3a9a4e; color: #fff; border-radius: 6px; cursor: pointer; }
+  .sync button.plain { background: #f7f7f7; color: #333; border-color: #ccc; }
+  .stat { display: inline-block; background: #f6f6f6; border: 1px solid #e2e2e2; border-radius: 8px; padding: 8px 14px; margin: 6px 0 12px 0; }
+  .stat .label { color: #666; font-size: 0.85em; display: block; }
+  .stat .value { font-size: 1.5em; font-weight: 600; }
+  .editor { border: 1px solid #ddd; border-radius: 8px; padding: 12px; margin: 10px 0 16px 0; }
+  .editor h2 { margin: 0 0 8px 0; font-size: 1.1em; }
+  .editor label { display: block; font-weight: 500; margin: 8px 0; }
+  .editor input[type="date"], .editor input[type="number"], .editor textarea { width: 100%; box-sizing: border-box; padding: 8px; font-size: 1em; border: 1px solid #ccc; border-radius: 6px; margin-top: 4px; }
+  .row3 { display: flex; gap: 8px; }
+  .row3 label { flex: 1; }
+  .checkrow { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+  .checkrow input { width: auto; }
+  .btnrow { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  button { font-size: 1em; padding: 8px 14px; border-radius: 6px; border: 1px solid #3a9a4e; background: #3a9a4e; color: #fff; cursor: pointer; }
+  button.plain { background: #f7f7f7; color: #333; border-color: #ccc; }
+  button.danger { background: #fff; color: #b3261e; border-color: #b3261e; }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 10px 0; }
+  ul.entries { list-style: none; padding: 0; margin: 0; }
+  li.entry { border: 1px solid #e2e2e2; border-radius: 8px; padding: 10px 12px; margin: 8px 0; }
+  .meta strong { margin-right: 10px; }
+  .small { color: #555; font-size: 0.92em; }
+  .tag { display: inline-block; background: #eef4ff; color: #1a56db; padding: 2px 8px; border-radius: 4px; font-size: 0.8em; font-weight: 600; }
+  .notetag { background: #f1f5f9; color: #475569; }
+  .triptag { background: #dcfce7; color: #16a34a; }
+  .tripline { margin-top: 8px; padding: 8px 12px; background: #f0fdf4; border-left: 4px solid #16a34a; border-radius: 4px; font-size: 0.88em; color: #14532d; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .pend { color: #b45309; font-weight: 600; }
+  .toprow { display: flex; justify-content: space-between; gap: 8px; }
+  .editbtn { padding: 4px 10px; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>⛽ Fuel Log — Witherwings</h1>
+  <p class="sub">Every fill-up, with MPG and trip summaries. <strong>Works at the pump with no signal</strong> — entries save on this phone first and sync to the shared log when Starlink is back.</p>
+
+  <div class="sync"><span id="syncStatus">Loading the fuel log…</span><button id="connectBtn" type="button" style="display:none">Connect this phone</button><button id="disconnectBtn" type="button" class="plain" style="display:none">Disconnect</button></div>
+
+  <div class="stat"><span class="label">Running MPG</span><span class="value" id="runningMpg">--</span></div>
+
+  <div class="editor" id="editor">
+    <h2 id="editorTitle">Add New Entry</h2>
+    <form id="entryForm">
+      <input type="hidden" id="fId">
+      <input type="hidden" id="fIsNote" value="false">
+      <label>Date <input type="date" id="fDate" required></label>
+      <div class="row3">
+        <label>Odometer <input type="number" id="fOdometer" required min="0" step="1"></label>
+        <label id="gallonsWrap">Gallons <input type="number" id="fGallons" min="0.001" step="0.001"></label>
+        <label id="priceWrap">Price (Total) <input type="number" id="fPrice" min="0" step="0.01"></label>
+      </div>
+      <label class="checkrow" id="tripWrap"><input type="checkbox" id="fTripEnd"> Mark as a Trip End point (trip stats count back to the previous Trip End)</label>
+      <label>Notes <textarea id="fNotes" rows="2"></textarea></label>
+      <div class="btnrow">
+        <button type="submit" id="btnSave">Save Entry</button>
+        <button type="button" class="plain" id="btnCancel">Clear</button>
+        <button type="button" class="danger" id="btnDelete" style="display:none">Delete</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="toolbar">
+    <button type="button" class="plain" id="btnAddNote">Add Note</button>
+    <button type="button" class="plain" id="btnImport">Import JSON</button>
+    <button type="button" class="plain" id="btnExport">Export JSON</button>
+    <input type="file" id="fileInput" accept="application/json" style="display:none">
+  </div>
+
+  <ul class="entries" id="entriesList"></ul>
+  <p class="small">Same phone connection as the grocery list — if this phone is already connected there, it is connected here too. Data lives in fuel-data.json on the shared lists site; a copy also stays on this phone so the log opens and takes entries with no signal at all.</p>
+</div>
+<script>
+(function () {
+  "use strict";
+  var CONTENTS_URL = "https://api.github.com/repos/MisterE000/Muse-list-/contents/fuel-data.json";
+  var RAW_URL = "https://raw.githubusercontent.com/MisterE000/Muse-list-/main/fuel-data.json";
+  var TOKEN_KEY = "groceryShared.token.v1"; // shared with the grocery list — connect once, works everywhere
+  var CACHE_KEY = "fuelLog.cache.v1";
+
+  var entries = [];
+  var pendingOps = []; // {type:'upsert', entry:{...}} | {type:'delete', id:'...'}
+  var lastSha = null;
+  var syncing = false;
+  var saveTimer = null;
+
+  // ---------- storage ----------
+  function getToken() { try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } }
+  function setToken(t) { try { if (t) localStorage.setItem(TOKEN_KEY, t); else localStorage.removeItem(TOKEN_KEY); } catch (e) {} }
+  function saveCache() {
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ sha: lastSha, entries: entries, ops: pendingOps })); } catch (e) {}
+  }
+  function loadCache() {
+    try {
+      var raw = localStorage.getItem(CACHE_KEY);
+      if (!raw) return false;
+      var c = JSON.parse(raw);
+      entries = Array.isArray(c.entries) ? c.entries : [];
+      pendingOps = Array.isArray(c.ops) ? c.ops : [];
+      lastSha = c.sha || null;
+      return true;
+    } catch (e) { return false; }
+  }
+
+  // ---------- helpers ----------
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
+  }
+  function sortedDesc() { return entries.slice().sort(function (a, b) { return b.odometer - a.odometer; }); }
+  function applyOps(base, ops) {
+    var map = {}, order = [];
+    base.forEach(function (e) { if (!map[e.id]) order.push(e.id); map[e.id] = e; });
+    ops.forEach(function (op) {
+      if (op.type === "upsert") { if (!map[op.entry.id]) order.push(op.entry.id); map[op.entry.id] = op.entry; }
+      else if (op.type === "delete") { delete map[op.id]; }
+    });
+    return order.filter(function (id) { return map[id]; }).map(function (id) { return map[id]; });
+  }
+  function setStatus(msg) { document.getElementById("syncStatus").innerHTML = msg; }
+  function refreshSyncUI() {
+    var has = !!getToken();
+    document.getElementById("connectBtn").style.display = has ? "none" : "";
+    document.getElementById("disconnectBtn").style.display = has ? "" : "none";
+    if (!has) {
+      setStatus(pendingOps.length
+        ? "Not connected — <span class='pend'>" + pendingOps.length + " change(s) saved on this phone only.</span> Tap Connect this phone to sync them."
+        : "Not connected — entries save on this phone only until you connect it.");
+    } else if (pendingOps.length) {
+      setStatus("<span class='pend'>" + pendingOps.length + " change(s) waiting to sync</span> — they'll go up when there's a connection.");
+    } else {
+      setStatus("Connected — the log is synced and shared.");
+    }
+  }
+
+  // ---------- stats & rendering ----------
+  function updateStats() {
+    var reg = entries.filter(function (e) { return !e.isNote; }).sort(function (a, b) { return a.odometer - b.odometer; });
+    var el = document.getElementById("runningMpg");
+    if (reg.length < 2) { el.textContent = "--"; return; }
+    var dist = reg[reg.length - 1].odometer - reg[0].odometer, gal = 0;
+    for (var i = 1; i < reg.length; i++) gal += Number(reg[i].gallons) || 0;
+    el.textContent = gal > 0 ? (dist / gal).toFixed(2) : "--";
+  }
+
+  function tripLine(desc, idx) {
+    var entry = desc[idx], start = null, i;
+    for (i = idx + 1; i < desc.length; i++) {
+      if (!desc[i].isNote && (desc[i].isTripEnd || i === desc.length - 1)) { start = desc[i]; break; }
+    }
+    if (!start) return "";
+    var dist = entry.odometer - start.odometer, gal = 0, cost = 0;
+    desc.forEach(function (e) {
+      if (!e.isNote && e.odometer > start.odometer && e.odometer <= entry.odometer) { gal += Number(e.gallons) || 0; cost += Number(e.price) || 0; }
+    });
+    var mpg = gal > 0 ? (dist / gal).toFixed(2) : "0.00";
+    return "<div class='tripline'><strong>🚩 Trip Summary:</strong><span>Distance: <b>" + dist.toLocaleString() + " mi</b></span><span>Total Cost: <b>$" + cost.toFixed(2) + "</b></span><span>Trip Economy: <b>" + mpg + " MPG</b></span></div>";
+  }
+
+  function render() {
+    updateStats();
+    var desc = sortedDesc();
+    var list = document.getElementById("entriesList");
+    var html = "";
+    desc.forEach(function (entry, idx) {
+      if (entry.isNote) {
+        html += "<li class='entry'><div class='toprow'><div><strong>" + esc(entry.date) + "</strong> &nbsp;" + Number(entry.odometer).toLocaleString() + " mi &nbsp;<span class='tag notetag'>Note</span>" +
+          (entry.notes ? "<div class='small' style='font-style:italic'>" + esc(entry.notes) + "</div>" : "") +
+          "</div><button type='button' class='plain editbtn' data-edit='" + esc(entry.id) + "'>Edit</button></div></li>";
+        return;
+      }
+      var prev = null, i;
+      for (i = idx + 1; i < desc.length; i++) { if (!desc[i].isNote) { prev = desc[i]; break; } }
+      var mpgTag = "";
+      if (prev) {
+        var dist = entry.odometer - prev.odometer;
+        if (dist > 0 && entry.gallons > 0) mpgTag = "<span class='tag'>" + (dist / entry.gallons).toFixed(1) + " mpg</span> ";
+      }
+      var ppg = (entry.gallons > 0 && entry.price > 0) ? "$" + (entry.price / entry.gallons).toFixed(3) + "/gal" : "";
+      html += "<li class='entry'><div class='toprow'><div><strong>" + esc(entry.date) + "</strong> &nbsp;" + Number(entry.odometer).toLocaleString() + " mi" +
+        (entry.isTripEnd ? " &nbsp;<span class='tag triptag'>Trip End Point</span>" : "") +
+        (entry.notes ? "<div class='small'>" + esc(entry.notes) + "</div>" : "") +
+        "</div><div style='text-align:right'>" + mpgTag + "<button type='button' class='plain editbtn' data-edit='" + esc(entry.id) + "'>Edit</button>" +
+        "<div class='small'>$" + Number(entry.price).toFixed(2) + " • " + Number(entry.gallons).toFixed(3) + " gal</div>" +
+        (ppg ? "<div class='small'>" + ppg + "</div>" : "") + "</div></div>" +
+        (entry.isTripEnd ? tripLine(desc, idx) : "") + "</li>";
+    });
+    list.innerHTML = html || "<li class='entry'>No entries yet.</li>";
+    Array.prototype.forEach.call(list.querySelectorAll("[data-edit]"), function (b) {
+      b.addEventListener("click", function () { editEntry(b.getAttribute("data-edit")); });
+    });
+  }
+
+  // ---------- form ----------
+  var form = document.getElementById("entryForm");
+  function setFormMode(isNote) {
+    document.getElementById("fIsNote").value = isNote ? "true" : "false";
+    document.getElementById("gallonsWrap").style.display = isNote ? "none" : "";
+    document.getElementById("priceWrap").style.display = isNote ? "none" : "";
+    document.getElementById("tripWrap").style.display = isNote ? "none" : "";
+    document.getElementById("fGallons").required = !isNote;
+    document.getElementById("fPrice").required = !isNote;
+    var editing = !!document.getElementById("fId").value;
+    document.getElementById("editorTitle").textContent = isNote ? (editing ? "Edit Note" : "Add New Note") : (editing ? "Edit Entry" : "Add New Entry");
+    document.getElementById("btnSave").textContent = isNote ? "Save Note" : "Save Entry";
+  }
+  function resetForm() {
+    form.reset();
+    document.getElementById("fId").value = "";
+    document.getElementById("fDate").value = new Date().toISOString().split("T")[0];
+    document.getElementById("btnDelete").style.display = "none";
+    document.getElementById("btnCancel").textContent = "Clear";
+    setFormMode(false);
+  }
+  function editEntry(id) {
+    var e = entries.find(function (x) { return x.id === id; });
+    if (!e) return;
+    document.getElementById("fId").value = e.id;
+    document.getElementById("fDate").value = e.date;
+    document.getElementById("fOdometer").value = e.odometer;
+    document.getElementById("fGallons").value = e.isNote ? "" : e.gallons;
+    document.getElementById("fPrice").value = e.isNote ? "" : e.price;
+    document.getElementById("fNotes").value = e.notes || "";
+    document.getElementById("fTripEnd").checked = !!e.isTripEnd;
+    setFormMode(!!e.isNote);
+    document.getElementById("btnDelete").style.display = "";
+    document.getElementById("btnCancel").textContent = "Cancel";
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  function queueUpsert(entry) {
+    pendingOps.push({ type: "upsert", entry: entry });
+    entries = applyOps(entries, [{ type: "upsert", entry: entry }]);
+    saveCache(); render(); refreshSyncUI(); scheduleSync();
+  }
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var isNote = document.getElementById("fIsNote").value === "true";
+    var id = document.getElementById("fId").value || ("e" + Date.now().toString(36) + Math.floor(Math.random() * 1e4).toString(36));
+    queueUpsert({
+      id: id,
+      date: document.getElementById("fDate").value,
+      odometer: Number(document.getElementById("fOdometer").value),
+      gallons: isNote ? 0 : Number(document.getElementById("fGallons").value),
+      price: isNote ? 0 : Number(document.getElementById("fPrice").value),
+      notes: document.getElementById("fNotes").value,
+      isNote: isNote,
+      isTripEnd: isNote ? false : document.getElementById("fTripEnd").checked
+    });
+    resetForm();
+  });
+  document.getElementById("btnCancel").addEventListener("click", resetForm);
+  document.getElementById("btnDelete").addEventListener("click", function () {
+    var id = document.getElementById("fId").value;
+    if (!id || !confirm("Delete this entry?")) return;
+    pendingOps.push({ type: "delete", id: id });
+    entries = entries.filter(function (x) { return x.id !== id; });
+    saveCache(); render(); refreshSyncUI(); scheduleSync();
+    resetForm();
+  });
+  document.getElementById("btnAddNote").addEventListener("click", function () {
+    resetForm();
+    if (entries.length) document.getElementById("fOdometer").value = Math.max.apply(null, entries.map(function (e) { return e.odometer; }));
+    setFormMode(true);
+    document.getElementById("fNotes").focus();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  // ---------- import / export (same JSON shape as the old Fuel Log app) ----------
+  document.getElementById("btnExport").addEventListener("click", function () {
+    var blob = new Blob([JSON.stringify(sortedDesc(), null, 2)], { type: "application/json" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "fuel_log_export.json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+  });
+  var fileInput = document.getElementById("fileInput");
+  document.getElementById("btnImport").addEventListener("click", function () { fileInput.click(); });
+  fileInput.addEventListener("change", function () {
+    var f = fileInput.files && fileInput.files[0];
+    if (!f) return;
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var parsed = JSON.parse(reader.result);
+        var arr = Array.isArray(parsed) ? parsed : parsed.entries;
+        if (!Array.isArray(arr)) throw new Error("bad format");
+        var n = 0;
+        arr.forEach(function (e) {
+          if (e && e.id && e.date && typeof e.odometer === "number") { queueUpsert(e); n++; }
+        });
+        alert("Imported " + n + " entr" + (n === 1 ? "y" : "ies") + " — they'll sync when there's a connection.");
+      } catch (err) { alert("That file didn't parse as a fuel log export."); }
+      fileInput.value = "";
+    };
+    reader.readAsText(f);
+  });
+
+  // ---------- GitHub sync ----------
+  function ghHeaders() {
+    var h = { "Accept": "application/vnd.github+json" };
+    var t = getToken();
+    if (t) h["Authorization"] = "Bearer " + t;
+    return h;
+  }
+  function fetchRemote() {
+    var url = getToken() ? CONTENTS_URL : RAW_URL + "?t=" + Date.now();
+    return fetch(url, { headers: ghHeaders() }).then(function (r) {
+      if (!r.ok) throw new Error("fetch " + r.status);
+      return r.json();
+    }).then(function (j) {
+      if (j && j.content) { // Contents API shape
+        lastSha = j.sha;
+        var data = JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g, "")))));
+        return Array.isArray(data) ? data : (data.entries || []);
+      }
+      return Array.isArray(j) ? j : (j.entries || []); // raw file shape
+    });
+  }
+  function refreshFromRemote() {
+    return fetchRemote().then(function (remoteEntries) {
+      entries = pendingOps.length ? applyOps(remoteEntries, pendingOps) : remoteEntries;
+      saveCache(); render(); refreshSyncUI();
+    }).catch(function () { /* offline — cache is already on screen */ refreshSyncUI(); });
+  }
+  function scheduleSync() {
+    if (saveTimer) clearTimeout(saveTimer);
+    saveTimer = setTimeout(syncNow, 900);
+  }
+  function syncNow() {
+    if (syncing || !getToken() || !pendingOps.length) { refreshSyncUI(); return; }
+    syncing = true;
+    fetchRemote().then(function (remoteEntries) {
+      var merged = applyOps(remoteEntries, pendingOps);
+      var payload = { version: 1, updated: new Date().toISOString(), entries: merged };
+      var body = { message: "Fuel log update from phone", content: btoa(unescape(encodeURIComponent(JSON.stringify(payload, null, 2)))), branch: "main" };
+      if (lastSha) body.sha = lastSha;
+      return fetch(CONTENTS_URL, { method: "PUT", headers: ghHeaders(), body: JSON.stringify(body) }).then(function (r) {
+        if (!r.ok) throw new Error("put " + r.status);
+        return r.json();
+      }).then(function (res) {
+        lastSha = res.content && res.content.sha ? res.content.sha : lastSha;
+        entries = merged; pendingOps = [];
+        saveCache(); render();
+      });
+    }).catch(function () { /* still offline or conflict — ops stay queued */ })
+      .then(function () { syncing = false; refreshSyncUI(); });
+  }
+  window.addEventListener("online", function () { refreshFromRemote().then(syncNow); });
+
+  document.getElementById("connectBtn").addEventListener("click", function () {
+    var t = prompt("Paste this phone's list token (one-time). It is stored only on this phone — the same token as the grocery list.", "");
+    if (!t) return;
+    setToken(t.trim());
+    setStatus("Checking that token…");
+    fetchRemote().then(function () {
+      refreshSyncUI();
+      if (pendingOps.length) syncNow(); else refreshFromRemote();
+    }).catch(function () {
+      setToken("");
+      refreshSyncUI();
+      alert("That token didn't check out — nothing was saved. Double-check the token and try again.");
+    });
+  });
+  document.getElementById("disconnectBtn").addEventListener("click", function () { setToken(""); refreshSyncUI(); });
+
+  // ---------- boot ----------
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./fuel-sw.js").catch(function () {});
+  }
+  loadCache();
+  render();
+  refreshSyncUI();
+  resetForm();
+  refreshFromRemote().then(function () { if (pendingOps.length) syncNow(); });
+})();
+</script>
+</body>
+</html>
