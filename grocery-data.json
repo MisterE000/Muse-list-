@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T00:02:44.000Z",
+  "updated": "2026-12-10T01:34:59.999Z",
   "stores": [
     {
       "items": [
@@ -34,9 +34,51 @@
     {
       "items": [
         {
+          "name": "7-up",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Hot dogs",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Propane hose",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "done": false,
+          "name": "Bread",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Jelly",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Salad",
+          "qty": "1 bag",
+          "fresh": false
+        },
+        {
           "done": false,
           "name": "Sweet onions",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Toilet paper",
+          "qty": "",
+          "done": false,
           "fresh": false
         },
         {
@@ -49,12 +91,6 @@
           "name": "Braats",
           "qty": "",
           "done": true,
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Bread",
-          "qty": "",
           "fresh": false
         },
         {
@@ -124,18 +160,6 @@
           "fresh": false
         },
         {
-          "name": "Hot dogs",
-          "qty": "",
-          "done": true,
-          "fresh": true
-        },
-        {
-          "done": true,
-          "name": "Jelly",
-          "qty": "",
-          "fresh": false
-        },
-        {
           "name": "Kleenex",
           "qty": "",
           "done": true,
@@ -202,12 +226,6 @@
           "fresh": false
         },
         {
-          "done": true,
-          "name": "Salad",
-          "qty": "1 bag",
-          "fresh": false
-        },
-        {
           "name": "Shredded cheese",
           "qty": "",
           "done": true,
@@ -221,12 +239,6 @@
         },
         {
           "name": "Taco lettuce",
-          "qty": "",
-          "done": true,
-          "fresh": false
-        },
-        {
-          "name": "Toilet paper",
           "qty": "",
           "done": true,
           "fresh": false
@@ -248,12 +260,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "7-up",
-          "qty": "",
-          "done": false,
-          "fresh": true
         }
       ],
       "store": "Walmart"
