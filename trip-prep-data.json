@@ -1,12 +1,18 @@
 {
   "version": 1,
-  "updated": "2026-12-10T21:35:25.626Z",
+  "updated": "2026-12-10T21:37:04.093Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
         {
           "name": "Battery charging",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Destination in phone",
           "qty": "",
           "done": false,
           "fresh": false
@@ -91,12 +97,6 @@
         },
         {
           "name": "Sink cabinet",
-          "qty": "",
-          "done": true,
-          "fresh": false
-        },
-        {
-          "name": "Destination in phone",
           "qty": "",
           "done": true,
           "fresh": false
