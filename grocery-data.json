@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T01:34:59.999Z",
+  "updated": "2026-12-10T15:45:30.156Z",
   "stores": [
     {
       "items": [
@@ -41,6 +41,12 @@
         },
         {
           "name": "Hot dogs",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Ketchup",
           "qty": "",
           "done": false,
           "fresh": true
