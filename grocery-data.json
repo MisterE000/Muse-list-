@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T15:46:10.477Z",
+  "updated": "2026-12-10T15:46:26.343Z",
   "stores": [
     {
       "items": [
@@ -59,6 +59,12 @@
         },
         {
           "name": "Propane hose",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "RV toilet paper",
           "qty": "",
           "done": false,
           "fresh": true
