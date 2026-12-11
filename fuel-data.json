@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T22:50:34.822Z",
+  "updated": "2026-12-11T00:31:26.222Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1200,6 +1200,16 @@
       "price": 73.57,
       "notes": "Agusta,ga",
       "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxi936oj1zz",
+      "date": "2026-12-11",
+      "odometer": 27788,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf i20 rest area",
+      "isNote": true,
       "isTripEnd": false
     }
   ]
