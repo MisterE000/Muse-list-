@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11T00:31:26.222Z",
+  "updated": "2026-12-11T19:48:55.354Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1210,6 +1210,16 @@
       "price": 0,
       "notes": "Dnf i20 rest area",
       "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxjefr1y1jp",
+      "date": "2026-12-11",
+      "odometer": 27941,
+      "gallons": 18.528,
+      "price": 48.9,
+      "notes": "",
+      "isNote": false,
       "isTripEnd": false
     }
   ]
