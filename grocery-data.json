@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T18:25:54.714Z",
+  "updated": "2026-12-12T14:31:37.044Z",
   "stores": [
     {
       "items": [
@@ -34,15 +34,15 @@
     {
       "items": [
         {
-          "name": "Propane hose",
+          "name": "7-up",
           "qty": "",
           "done": false,
           "fresh": true
         },
         {
-          "name": "7-up",
+          "name": "Propane hose",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": true
         },
         {
