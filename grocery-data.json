@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T15:58:44.232Z",
+  "updated": "2026-12-12T15:59:49.617Z",
   "stores": [
     {
       "items": [
@@ -43,6 +43,12 @@
           "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Salad",
+          "qty": "1 bag",
           "fresh": false
         },
         {
@@ -218,12 +224,6 @@
           "qty": "",
           "done": true,
           "fresh": true
-        },
-        {
-          "done": true,
-          "name": "Salad",
-          "qty": "1 bag",
-          "fresh": false
         },
         {
           "name": "Shredded cheese",
