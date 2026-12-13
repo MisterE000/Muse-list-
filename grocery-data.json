@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T18:43:01.540Z",
+  "updated": "2026-12-13T18:43:12.599Z",
   "stores": [
     {
       "items": [
@@ -67,6 +67,12 @@
           "done": false,
           "name": "Jelly",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Rotel",
+          "qty": "",
+          "done": false,
           "fresh": false
         },
         {
@@ -209,12 +215,6 @@
         },
         {
           "name": "Ranch powder",
-          "qty": "",
-          "done": true,
-          "fresh": false
-        },
-        {
-          "name": "Rotel",
           "qty": "",
           "done": true,
           "fresh": false
