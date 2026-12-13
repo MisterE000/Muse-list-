@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T18:43:17.927Z",
+  "updated": "2026-12-13T18:43:28.440Z",
   "stores": [
     {
       "items": [
@@ -35,6 +35,12 @@
       "items": [
         {
           "name": "Hot dogs",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Paper plates",
           "qty": "",
           "done": false,
           "fresh": true
