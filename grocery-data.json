@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T18:42:56.812Z",
+  "updated": "2026-12-13T18:42:59.212Z",
   "stores": [
     {
       "items": [
@@ -33,6 +33,12 @@
     },
     {
       "items": [
+        {
+          "name": "Hot dogs",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
         {
           "name": "Propane hose",
           "qty": "",
@@ -134,12 +140,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "Hot dogs",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "done": true,
