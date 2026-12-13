@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T17:38:35.014Z",
+  "updated": "2026-12-13T18:01:42.815Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1228,6 +1228,16 @@
       "odometer": 28178,
       "gallons": 21.983,
       "price": 60.65,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxm5hkth5o9",
+      "date": "2026-12-13",
+      "odometer": 28463,
+      "gallons": 25.33,
+      "price": 71.41,
       "notes": "",
       "isNote": false,
       "isTripEnd": false
