@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T18:43:12.599Z",
+  "updated": "2026-12-13T18:43:17.927Z",
   "stores": [
     {
       "items": [
@@ -41,6 +41,12 @@
         },
         {
           "name": "Propane hose",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Shredded cheese",
           "qty": "",
           "done": false,
           "fresh": true
@@ -221,12 +227,6 @@
         },
         {
           "name": "RV toilet paper",
-          "qty": "",
-          "done": true,
-          "fresh": true
-        },
-        {
-          "name": "Shredded cheese",
           "qty": "",
           "done": true,
           "fresh": true
