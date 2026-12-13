@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T15:59:49.617Z",
+  "updated": "2026-12-13T18:42:48.265Z",
   "stores": [
     {
       "items": [
@@ -41,6 +41,12 @@
         },
         {
           "done": false,
+          "name": "Bread",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
           "fresh": false
@@ -67,12 +73,6 @@
           "name": "Braats",
           "qty": "",
           "done": true,
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Bread",
-          "qty": "",
           "fresh": false
         },
         {
