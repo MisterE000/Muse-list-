@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T20:08:08.064Z",
+  "updated": "2026-12-13T23:56:50.012Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1250,6 +1250,16 @@
       "price": 0,
       "notes": "Dnf ",
       "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxmi67zq74l",
+      "date": "2026-12-13",
+      "odometer": 20654,
+      "gallons": 16.931,
+      "price": 45.02,
+      "notes": "Lost front driver wheel chrome.",
+      "isNote": false,
       "isTripEnd": false
     }
   ]
