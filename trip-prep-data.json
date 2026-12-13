@@ -1,10 +1,16 @@
 {
   "version": 1,
-  "updated": "2026-12-10T21:37:19.727Z",
+  "updated": "2026-12-13T15:32:45.863Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
+        {
+          "name": "Check bottled water level",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
         {
           "name": "Destination in phone",
           "qty": "",
