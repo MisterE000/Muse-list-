@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T18:01:42.815Z",
+  "updated": "2026-12-13T20:08:08.064Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1240,6 +1240,16 @@
       "price": 71.41,
       "notes": "",
       "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxma05qa651",
+      "date": "2026-12-13",
+      "odometer": 28553,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf ",
+      "isNote": true,
       "isTripEnd": false
     }
   ]
