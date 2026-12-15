@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T23:58:51.205Z",
+  "updated": "2026-12-15T19:17:37.776Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1269,6 +1269,16 @@
       "gallons": 16.931,
       "price": 45.02,
       "notes": "Lost front driver chrome cover",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxp32wn550b",
+      "date": "2026-12-15",
+      "odometer": 28870,
+      "gallons": 25.643,
+      "price": 72.8,
+      "notes": "",
       "isNote": false,
       "isTripEnd": false
     }
