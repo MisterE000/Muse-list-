@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T18:36:30.761Z",
+  "updated": "2026-12-15T18:38:01.184Z",
   "stores": [
     {
       "items": [
@@ -58,12 +58,6 @@
           "fresh": true
         },
         {
-          "name": "Shredded cheese",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
           "done": false,
           "name": "Bread",
           "qty": "",
@@ -79,12 +73,6 @@
           "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Eggs",
-          "qty": "",
           "fresh": false
         },
         {
@@ -157,6 +145,12 @@
           "name": "Cooking spray",
           "qty": "",
           "done": true,
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Eggs",
+          "qty": "",
           "fresh": false
         },
         {
@@ -245,6 +239,12 @@
         },
         {
           "name": "RV toilet paper",
+          "qty": "",
+          "done": true,
+          "fresh": true
+        },
+        {
+          "name": "Shredded cheese",
           "qty": "",
           "done": true,
           "fresh": true
