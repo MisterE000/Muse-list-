@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T13:44:13.636Z",
+  "updated": "2026-12-15T17:05:13.789Z",
   "stores": [
     {
       "items": [
@@ -76,6 +76,12 @@
           "fresh": false
         },
         {
+          "name": "Charcoal",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
           "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
@@ -140,12 +146,6 @@
           "qty": "",
           "done": true,
           "fresh": true
-        },
-        {
-          "name": "Charcoal",
-          "qty": "",
-          "done": true,
-          "fresh": false
         },
         {
           "name": "Chicken breast",
