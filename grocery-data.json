@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T18:38:01.184Z",
+  "updated": "2026-12-15T18:39:19.779Z",
   "stores": [
     {
       "items": [
@@ -40,12 +40,6 @@
           "fresh": true
         },
         {
-          "name": "Ibuprofen",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
           "name": "Paper plates",
           "qty": "",
           "done": false,
@@ -64,12 +58,6 @@
           "fresh": false
         },
         {
-          "name": "Charcoal",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
@@ -79,12 +67,6 @@
           "done": false,
           "name": "Jelly",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Rotel",
-          "qty": "",
-          "done": false,
           "fresh": false
         },
         {
@@ -130,6 +112,12 @@
           "fresh": true
         },
         {
+          "name": "Charcoal",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
           "name": "Chicken breast",
           "qty": "",
           "done": true,
@@ -164,6 +152,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "Ibuprofen",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Ketchup",
@@ -233,6 +227,12 @@
         },
         {
           "name": "Ranch powder",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
+          "name": "Rotel",
           "qty": "",
           "done": true,
           "fresh": false
