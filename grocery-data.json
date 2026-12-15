@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T18:51:49.942Z",
+  "updated": "2026-12-15T18:54:39.956Z",
   "stores": [
     {
       "items": [
@@ -33,18 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Ground turkey",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Salad",
-          "qty": "1 bag",
-          "fresh": false
-        },
         {
           "name": "7-up",
           "qty": "",
@@ -121,6 +109,12 @@
           "done": true,
           "name": "Eggs",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Ground turkey",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
@@ -242,6 +236,12 @@
           "qty": "",
           "done": true,
           "fresh": true
+        },
+        {
+          "done": true,
+          "name": "Salad",
+          "qty": "1 bag",
+          "fresh": false
         },
         {
           "name": "Shredded cheese",
