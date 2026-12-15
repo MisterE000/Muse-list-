@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T18:40:19.270Z",
+  "updated": "2026-12-15T18:43:14.560Z",
   "stores": [
     {
       "items": [
@@ -34,12 +34,6 @@
     {
       "items": [
         {
-          "name": "Hot dogs",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
           "name": "Paper plates",
           "qty": "",
           "done": false,
@@ -55,12 +49,6 @@
           "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Jelly",
-          "qty": "",
           "fresh": false
         },
         {
@@ -154,10 +142,22 @@
           "fresh": false
         },
         {
+          "name": "Hot dogs",
+          "qty": "",
+          "done": true,
+          "fresh": true
+        },
+        {
           "name": "Ibuprofen",
           "qty": "",
           "done": true,
           "fresh": true
+        },
+        {
+          "done": true,
+          "name": "Jelly",
+          "qty": "",
+          "fresh": false
         },
         {
           "name": "Ketchup",
