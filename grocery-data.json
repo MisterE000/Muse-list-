@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13T19:36:23.129Z",
+  "updated": "2026-12-15T13:44:13.636Z",
   "stores": [
     {
       "items": [
@@ -53,6 +53,12 @@
         },
         {
           "name": "Propane hose",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Ramin",
           "qty": "",
           "done": false,
           "fresh": true
