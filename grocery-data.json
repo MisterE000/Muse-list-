@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T17:05:13.789Z",
+  "updated": "2026-12-15T18:36:30.761Z",
   "stores": [
     {
       "items": [
@@ -47,12 +47,6 @@
         },
         {
           "name": "Paper plates",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Propane hose",
           "qty": "",
           "done": false,
           "fresh": true
@@ -236,6 +230,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "Propane hose",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Ranch powder",
