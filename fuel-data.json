@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T19:17:37.776Z",
+  "updated": "2026-12-17T22:48:38.416Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1279,6 +1279,16 @@
       "gallons": 25.643,
       "price": 72.8,
       "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxs5hz465b5",
+      "date": "2026-12-17",
+      "odometer": 29143,
+      "gallons": 26.912,
+      "price": 77.48,
+      "notes": "Victoria",
       "isNote": false,
       "isTripEnd": false
     }
