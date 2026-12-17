@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-13T15:32:45.863Z",
+  "updated": "2026-12-17T14:38:12.181Z",
   "stores": [
     {
       "store": "In-transit",
       "items": [
         {
-          "name": "Check bottled water level",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
           "name": "Destination in phone",
           "qty": "",
           "done": false,
           "fresh": false
+        },
+        {
+          "name": "Check bottled water level",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Battery charging",
