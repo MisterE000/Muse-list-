@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T20:10:51.510Z",
+  "updated": "2026-12-18T20:10:54.891Z",
   "stores": [
     {
       "items": [
@@ -38,6 +38,12 @@
           "qty": "",
           "done": false,
           "fresh": true
+        },
+        {
+          "name": "Ground turkey",
+          "qty": "",
+          "done": false,
+          "fresh": false
         },
         {
           "name": "7-up",
@@ -109,12 +115,6 @@
           "done": true,
           "name": "Eggs",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Ground turkey",
-          "qty": "",
-          "done": true,
           "fresh": false
         },
         {
