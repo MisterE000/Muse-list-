@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T20:14:40.227Z",
+  "updated": "2026-12-18T20:14:44.486Z",
   "stores": [
     {
       "items": [
@@ -43,12 +43,6 @@
           "name": "Ground turkey",
           "qty": "",
           "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Sweet onions",
-          "qty": "",
           "fresh": false
         },
         {
@@ -258,6 +252,12 @@
         {
           "done": true,
           "name": "Soy sauce",
+          "qty": "",
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Sweet onions",
           "qty": "",
           "fresh": false
         },
