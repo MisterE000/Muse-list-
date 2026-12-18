@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T20:10:54.891Z",
+  "updated": "2026-12-18T20:10:59.858Z",
   "stores": [
     {
       "items": [
@@ -35,6 +35,12 @@
       "items": [
         {
           "name": "Chicken breast",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Hot dogs",
           "qty": "",
           "done": false,
           "fresh": true
@@ -122,12 +128,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "Hot dogs",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "name": "Ibuprofen",
