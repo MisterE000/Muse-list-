@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T20:10:39.154Z",
+  "updated": "2026-12-18T20:10:48.285Z",
   "stores": [
     {
       "items": [
@@ -33,6 +33,12 @@
     },
     {
       "items": [
+        {
+          "name": "Chicken breast",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
         {
           "name": "Braats",
           "qty": "",
@@ -80,12 +86,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "Chicken breast",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "done": true,
