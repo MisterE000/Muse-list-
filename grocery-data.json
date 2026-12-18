@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18T20:14:44.486Z",
+  "updated": "2026-12-18T20:20:11.084Z",
   "stores": [
     {
       "items": [
@@ -33,18 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Chicken breast",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Ground turkey",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "7-up",
           "qty": "",
@@ -94,6 +82,12 @@
           "fresh": false
         },
         {
+          "name": "Chicken breast",
+          "qty": "",
+          "done": true,
+          "fresh": true
+        },
+        {
           "done": true,
           "name": "Coffee filters",
           "qty": "",
@@ -115,6 +109,12 @@
           "done": true,
           "name": "Eggs",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Ground turkey",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
