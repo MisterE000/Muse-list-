@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T19:38:28.923Z",
+  "updated": "2026-12-19T21:52:55.891Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1300,6 +1300,16 @@
       "price": 45.71,
       "notes": "",
       "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emxuye1t76b",
+      "date": "2026-12-19",
+      "odometer": 29151,
+      "gallons": 0,
+      "price": 0,
+      "notes": "Dnf lake corpus",
+      "isNote": true,
       "isTripEnd": false
     }
   ]
