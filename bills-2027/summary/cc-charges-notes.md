@@ -42,17 +42,18 @@
 
 ## Variable items
 
-- **Food = Sam's Club + Walmart, except fuel stays in fuel** (rules
-  confirmed by Mr.E 2026-12-20). Joint food: $5,871.95 in 2026;
-  at +10% = $6,459.15/year, $269.13/payday. Fun Fund (RV) food:
-  $784.42; at +10% = $862.86/year. Combined food $6,656.37;
-  at +10% = $7,322.01/year, $305.08/payday. The Sam's/Walmart
+- **Food = Sam's Club + Walmart + Aldi + Kroger, except fuel stays
+  in fuel** (rules confirmed by Mr.E 2026-12-20). Joint food:
+  $6,746.66 in 2026 (Sam's/Walmart non-fuel $5,871.95 + Aldi $691.10 +
+  Kroger $183.61); at +10% = $7,421.33/year, $309.22/payday.
+  Fun Fund (RV) food: $840.48 (Sam's/Walmart non-fuel $784.42 + Aldi
+  $56.06); at +10% = $924.53/year. Combined food $7,587.14;
+  at +10% = $8,345.85/year, $347.74/payday. The Sam's/Walmart
   charges categorized Gas/Automotive ($211.86 Joint, $867.48 Fun Fund)
   stay in fuel, not food. December Joint food is $0 in the file and
   November only $38.62 - food shifted to Fun Fund while traveling, so
-  extrapolate December with care. Other grocery merchants (Aldi,
-  Kroger) allocated Joint add $874.71 and are not in the food line
-  under this rule unless Mr.E says otherwise.
+  extrapolate December with care. Unallocated Aldi charges ($71.41,
+  TJM Mar-Sep) will join food once that block is allocated.
 - **Joint Amazon** - $3,322.87 (46 charges), including Gary's new
   computer $1,203.74 in September. Excluding the computer, about
   $2,119. Several notes mark RV items (waste valve, power converter,
