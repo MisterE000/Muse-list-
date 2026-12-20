@@ -36,8 +36,9 @@
 - **Patreon** - $1.00 monthly, Joint, all 12 months.
 - **YouTube membership** - $4.99 monthly Apr-Oct (unallocated Apr-Sep,
   Joint in Oct).
-- **NYTimes $4/month and WFYI $5/month** - allocated to Tina, so
-  presumably personal, not joint bills. Confirm.
+- **NYTimes $4/month and WFYI $5/month** - allocated to Tina: her
+  personal charges, excluded from this review (confirmed by Mr.E
+  2026-12-20). All "Tina" items are excluded.
 
 ## Variable items
 
@@ -57,20 +58,19 @@
   Sam's Club $352.03 (Jun). Joint monthly totals swing from $289.78
   (Nov, traveling) to $2,804.58 (Jan, tires included).
 
-## Fun Fund (best guess: RV trip costs)
+## Fun Fund (confirmed: RV trips, the separate fund)
 
 - 2026 total $6,563.71: gas/automotive $4,496.67, merchandise $911.06,
   dining $403.63, plus park fees and small items. Charges cluster in
   Jan, Apr-May, and Aug-Dec, matching trip periods; none in Feb, Mar,
   Jun, or Jul.
-- If Fun Fund is the RV trip bucket, this is the core of category 4,
-  but December is incomplete and any RV costs paid from other accounts
-  (the wash-through in joint checking) still need adding.
+- This is the core of category 4 (RV trip costs), kept separate from
+  household variable expenses. December is incomplete, and any RV
+  costs paid from other accounts (the wash-through in joint checking)
+  still need adding.
 
 ## Questions created
 
-- Is Fun Fund exactly the RV trip bucket, and is Tina's allocation
-  entirely outside the joint bills contribution?
 - Can the unallocated TJM Mar-Sep block ($7,067.19) be allocated?
   Without it, Joint/Tina/Fun Fund totals for those months are understated.
 - Is State Farm $160.16 a monthly fixed line, and for what?
