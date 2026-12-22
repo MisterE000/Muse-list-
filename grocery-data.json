@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:45:06.165Z",
+  "updated": "2026-12-22T14:45:12.959Z",
   "stores": [
     {
       "items": [
@@ -33,6 +33,12 @@
     },
     {
       "items": [
+        {
+          "name": "Hot dogs",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
         {
           "done": false,
           "name": "Bread",
@@ -122,12 +128,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "Hot dogs",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "name": "Ibuprofen",
