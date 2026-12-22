@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:45:53.023Z",
+  "updated": "2026-12-22T21:39:09.690Z",
   "stores": [
     {
       "items": [
@@ -49,6 +49,12 @@
           "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
+          "fresh": false
+        },
+        {
+          "name": "Ground turkey",
+          "qty": "",
+          "done": false,
           "fresh": false
         },
         {
@@ -139,12 +145,6 @@
           "done": true,
           "name": "Eggs",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Ground turkey",
-          "qty": "",
-          "done": true,
           "fresh": false
         },
         {
