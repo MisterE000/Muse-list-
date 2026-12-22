@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T21:39:09.690Z",
+  "updated": "2026-12-22T21:48:24.176Z",
   "stores": [
     {
       "items": [
@@ -53,6 +53,12 @@
         },
         {
           "name": "Ground turkey",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Kleenex",
           "qty": "",
           "done": false,
           "fresh": false
@@ -170,12 +176,6 @@
           "qty": "",
           "done": true,
           "fresh": true
-        },
-        {
-          "name": "Kleenex",
-          "qty": "",
-          "done": true,
-          "fresh": false
         },
         {
           "done": true,
