@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:45:12.959Z",
+  "updated": "2026-12-22T14:45:24.989Z",
   "stores": [
     {
       "items": [
@@ -49,6 +49,12 @@
           "done": false,
           "name": "Corned beef hash",
           "qty": "1 can",
+          "fresh": false
+        },
+        {
+          "name": "Peanut butter",
+          "qty": "",
+          "done": false,
           "fresh": false
         },
         {
@@ -182,12 +188,6 @@
           "qty": "",
           "done": true,
           "fresh": true
-        },
-        {
-          "name": "Peanut butter",
-          "qty": "",
-          "done": true,
-          "fresh": false
         },
         {
           "done": true,
