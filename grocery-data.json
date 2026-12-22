@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:44:51.346Z",
+  "updated": "2026-12-22T14:45:06.165Z",
   "stores": [
     {
       "items": [
@@ -37,6 +37,12 @@
           "done": false,
           "name": "Bread",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Corned beef hash",
+          "qty": "1 can",
           "fresh": false
         },
         {
@@ -97,12 +103,6 @@
           "name": "Cooking spray",
           "qty": "",
           "done": true,
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Corned beef hash",
-          "qty": "1 can",
           "fresh": false
         },
         {
