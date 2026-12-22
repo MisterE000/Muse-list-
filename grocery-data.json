@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T21:57:47.115Z",
+  "updated": "2026-12-22T21:57:49.744Z",
   "stores": [
     {
       "items": [
@@ -35,12 +35,6 @@
       "items": [
         {
           "name": "Ground turkey",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "name": "Peanut butter",
           "qty": "",
           "done": false,
           "fresh": false
@@ -200,6 +194,12 @@
           "qty": "",
           "done": true,
           "fresh": true
+        },
+        {
+          "name": "Peanut butter",
+          "qty": "",
+          "done": true,
+          "fresh": false
         },
         {
           "done": true,
