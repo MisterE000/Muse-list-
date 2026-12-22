@@ -26,9 +26,18 @@
 <a class="card" href="spend-your-money-twice.html"><h2>🎧 Spend Your Money Twice — Full Audiobook</h2><p>The complete flagship S.A.F.E. book read aloud, free — listen on the page or download each chapter.</p></a>
 <a class="card" href="starship-intervals.html"><h2>🚀 Starship: Static Fire → Launch</h2><p>Flights 4–15: how long after both vehicles' static fires did they actually launch.</p></a>
 <script>
-// One tap opens the page (some phones eat the first tap as a focus/hover).
+// One tap opens the page (some phones eat the first tap as a focus/hover),
+// but a finger that moved was scrolling, not tapping — never navigate then.
 document.querySelectorAll('a.card').forEach(function(a){
-  a.addEventListener('touchend', function(e){ e.preventDefault(); window.location.href = a.href; }, {passive:false});
+  var startX = 0, startY = 0;
+  a.addEventListener('touchstart', function(e){
+    startX = e.touches[0].clientX; startY = e.touches[0].clientY;
+  }, {passive:true});
+  a.addEventListener('touchend', function(e){
+    var t = e.changedTouches[0];
+    if (Math.abs(t.clientX - startX) > 12 || Math.abs(t.clientY - startY) > 12) return;
+    e.preventDefault(); window.location.href = a.href;
+  }, {passive:false});
 });
 </script>
 </body>
