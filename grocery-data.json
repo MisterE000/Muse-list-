@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:45:43.720Z",
+  "updated": "2026-12-22T14:45:53.023Z",
   "stores": [
     {
       "items": [
@@ -67,6 +67,12 @@
           "name": "Rotel",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Salad",
+          "qty": "1 bag",
           "fresh": false
         },
         {
@@ -236,12 +242,6 @@
           "qty": "",
           "done": true,
           "fresh": true
-        },
-        {
-          "done": true,
-          "name": "Salad",
-          "qty": "1 bag",
-          "fresh": false
         },
         {
           "name": "Shredded cheese",
