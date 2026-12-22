@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T22:01:49.405Z",
+  "updated": "2026-12-22T22:43:04.848Z",
   "stores": [
     {
       "items": [
@@ -33,12 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Propane",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "7-up",
           "qty": "",
@@ -205,6 +199,12 @@
           "done": true,
           "name": "Pizza sauce",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Propane",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
