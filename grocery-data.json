@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T21:48:24.176Z",
+  "updated": "2026-12-22T21:48:43.999Z",
   "stores": [
     {
       "items": [
@@ -35,6 +35,12 @@
       "items": [
         {
           "name": "Hot dogs",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Pure special packets",
           "qty": "",
           "done": false,
           "fresh": true
