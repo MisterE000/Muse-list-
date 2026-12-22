@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T21:57:49.744Z",
+  "updated": "2026-12-22T22:01:46.223Z",
   "stores": [
     {
       "items": [
@@ -33,12 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Ground turkey",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
         {
           "name": "Propane",
           "qty": "",
@@ -127,6 +121,12 @@
           "done": true,
           "name": "Eggs",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Ground turkey",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
