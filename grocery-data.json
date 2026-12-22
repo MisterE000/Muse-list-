@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:45:24.989Z",
+  "updated": "2026-12-22T14:45:35.659Z",
   "stores": [
     {
       "items": [
@@ -53,6 +53,12 @@
         },
         {
           "name": "Peanut butter",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Propane",
           "qty": "",
           "done": false,
           "fresh": false
@@ -199,12 +205,6 @@
           "done": true,
           "name": "Pizza sauce",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Propane",
-          "qty": "",
-          "done": true,
           "fresh": false
         },
         {
