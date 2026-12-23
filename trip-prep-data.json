@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T00:41:55.896Z",
+  "updated": "2026-12-23T17:47:34.681Z",
   "stores": [
     {
       "store": "In-transit",
@@ -8,7 +8,7 @@
         {
           "name": "Cold pack",
           "qty": "",
-          "done": true,
+          "done": false,
           "fresh": true
         },
         {
