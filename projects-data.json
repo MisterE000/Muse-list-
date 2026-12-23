@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T14:35:42.306Z",
+  "updated": "2026-12-23T22:08:01.389Z",
   "stores": [
     {
       "store": "Top 3 — While Traveling",
@@ -36,6 +36,12 @@
         },
         {
           "name": "Add a button controlled light above the entry door",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Propane spare master tank hose",
           "qty": "",
           "done": false,
           "fresh": true
