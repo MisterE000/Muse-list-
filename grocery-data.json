@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22T22:43:04.848Z",
+  "updated": "2026-12-23T00:36:54.639Z",
   "stores": [
     {
       "items": [
@@ -34,6 +34,42 @@
     {
       "items": [
         {
+          "name": "Kleenex",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Fiesta Blend Cheese",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Paper bowls",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Pita chips/crackers",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Pyure Stevia Sweetener",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Ramen",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
           "name": "7-up",
           "qty": "",
           "done": true,
@@ -46,15 +82,15 @@
           "fresh": true
         },
         {
-          "name": "Braats",
-          "qty": "",
-          "done": true,
-          "fresh": false
-        },
-        {
           "done": true,
           "name": "Bread",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Braats",
+          "qty": "",
+          "done": true,
           "fresh": false
         },
         {
@@ -112,6 +148,12 @@
           "fresh": false
         },
         {
+          "done": true,
+          "name": "Jelly",
+          "qty": "",
+          "fresh": false
+        },
+        {
           "name": "Ground turkey",
           "qty": "",
           "done": true,
@@ -136,22 +178,10 @@
           "fresh": true
         },
         {
-          "done": true,
-          "name": "Jelly",
-          "qty": "",
-          "fresh": false
-        },
-        {
           "name": "Ketchup",
           "qty": "",
           "done": true,
           "fresh": true
-        },
-        {
-          "name": "Kleenex",
-          "qty": "",
-          "done": true,
-          "fresh": false
         },
         {
           "done": true,
