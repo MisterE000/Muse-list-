@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T00:36:54.639Z",
+  "updated": "2026-12-23T00:37:32.629Z",
   "stores": [
     {
       "items": [
@@ -34,12 +34,6 @@
     {
       "items": [
         {
-          "name": "Kleenex",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
           "name": "Fiesta Blend Cheese",
           "qty": "",
           "done": false,
@@ -58,16 +52,16 @@
           "fresh": true
         },
         {
-          "name": "Pyure Stevia Sweetener",
+          "name": "Ramen",
           "qty": "",
           "done": false,
           "fresh": true
         },
         {
-          "name": "Ramen",
+          "name": "Kleenex",
           "qty": "",
           "done": false,
-          "fresh": true
+          "fresh": false
         },
         {
           "name": "7-up",
@@ -82,15 +76,15 @@
           "fresh": true
         },
         {
-          "done": true,
-          "name": "Bread",
-          "qty": "",
-          "fresh": false
-        },
-        {
           "name": "Braats",
           "qty": "",
           "done": true,
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "Bread",
+          "qty": "",
           "fresh": false
         },
         {
@@ -148,12 +142,6 @@
           "fresh": false
         },
         {
-          "done": true,
-          "name": "Jelly",
-          "qty": "",
-          "fresh": false
-        },
-        {
           "name": "Ground turkey",
           "qty": "",
           "done": true,
@@ -176,6 +164,12 @@
           "qty": "",
           "done": true,
           "fresh": true
+        },
+        {
+          "done": true,
+          "name": "Jelly",
+          "qty": "",
+          "fresh": false
         },
         {
           "name": "Ketchup",
@@ -245,6 +239,12 @@
         },
         {
           "name": "Pure special packets",
+          "qty": "",
+          "done": true,
+          "fresh": true
+        },
+        {
+          "name": "Pyure Stevia Sweetener",
           "qty": "",
           "done": true,
           "fresh": true
