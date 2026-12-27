@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T23:15:34.228Z",
+  "updated": "2026-12-27T23:15:48.187Z",
   "stores": [
     {
       "items": [
@@ -53,6 +53,18 @@
         },
         {
           "name": "Ramen",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "RV toilet paper",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Shredded cheese",
           "qty": "",
           "done": false,
           "fresh": true
@@ -266,18 +278,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "RV toilet paper",
-          "qty": "",
-          "done": true,
-          "fresh": true
-        },
-        {
-          "name": "Shredded cheese",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "done": true,
