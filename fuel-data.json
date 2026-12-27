@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T00:00:22.925Z",
+  "updated": "2026-12-27T22:04:19.201Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1350,6 +1350,16 @@
       "price": 0,
       "notes": "D&f.  Palmetto state park,tx",
       "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "emy6ebi292md",
+      "date": "2026-12-27",
+      "odometer": 30116,
+      "gallons": 17.812,
+      "price": 47.36,
+      "notes": "",
+      "isNote": false,
       "isTripEnd": false
     }
   ]
