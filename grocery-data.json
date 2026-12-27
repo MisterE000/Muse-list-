@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T23:15:48.187Z",
+  "updated": "2026-12-27T23:15:51.025Z",
   "stores": [
     {
       "items": [
@@ -77,6 +77,12 @@
         },
         {
           "name": "Ground turkey",
+          "qty": "",
+          "done": false,
+          "fresh": false
+        },
+        {
+          "name": "Rotel",
           "qty": "",
           "done": false,
           "fresh": false
@@ -269,12 +275,6 @@
         },
         {
           "name": "Ranch powder",
-          "qty": "",
-          "done": true,
-          "fresh": false
-        },
-        {
-          "name": "Rotel",
           "qty": "",
           "done": true,
           "fresh": false
