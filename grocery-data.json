@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T23:15:58.776Z",
+  "updated": "2026-12-27T23:16:02.059Z",
   "stores": [
     {
       "items": [
@@ -97,6 +97,12 @@
           "name": "Taco lettuce",
           "qty": "",
           "done": false,
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "White American cheese",
+          "qty": "",
           "fresh": false
         },
         {
@@ -301,12 +307,6 @@
           "name": "Water bottles",
           "qty": "",
           "done": true,
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "White American cheese",
-          "qty": "",
           "fresh": false
         },
         {
