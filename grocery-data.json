@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T23:15:51.025Z",
+  "updated": "2026-12-27T23:15:58.776Z",
   "stores": [
     {
       "items": [
@@ -91,6 +91,12 @@
           "done": false,
           "name": "Salad",
           "qty": "1 bag",
+          "fresh": false
+        },
+        {
+          "name": "Taco lettuce",
+          "qty": "",
+          "done": false,
           "fresh": false
         },
         {
@@ -289,12 +295,6 @@
           "done": true,
           "name": "Sweet onions",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Taco lettuce",
-          "qty": "",
-          "done": true,
           "fresh": false
         },
         {
