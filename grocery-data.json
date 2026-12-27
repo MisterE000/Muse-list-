@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T23:14:41.259Z",
+  "updated": "2026-12-27T23:15:00.424Z",
   "stores": [
     {
       "items": [
@@ -61,6 +61,12 @@
           "done": false,
           "name": "Bread",
           "qty": "",
+          "fresh": false
+        },
+        {
+          "name": "Ground turkey",
+          "qty": "",
+          "done": false,
           "fresh": false
         },
         {
@@ -133,12 +139,6 @@
           "done": true,
           "name": "Eggs",
           "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Ground turkey",
-          "qty": "",
-          "done": true,
           "fresh": false
         },
         {
