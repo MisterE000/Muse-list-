@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T00:37:35.059Z",
+  "updated": "2026-12-27T23:14:41.259Z",
   "stores": [
     {
       "items": [
@@ -58,6 +58,12 @@
           "fresh": true
         },
         {
+          "done": false,
+          "name": "Bread",
+          "qty": "",
+          "fresh": false
+        },
+        {
           "name": "7-up",
           "qty": "",
           "done": true,
@@ -73,12 +79,6 @@
           "name": "Braats",
           "qty": "",
           "done": true,
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Bread",
-          "qty": "",
           "fresh": false
         },
         {
