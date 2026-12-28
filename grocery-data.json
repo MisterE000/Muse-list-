@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-28T20:54:45.438Z",
+  "updated": "2026-12-28T22:39:47.407Z",
   "stores": [
     {
       "items": [
@@ -97,6 +97,12 @@
           "done": false,
           "name": "Salad",
           "qty": "1 bag",
+          "fresh": false
+        },
+        {
+          "done": false,
+          "name": "Sweet onions",
+          "qty": "",
           "fresh": false
         },
         {
@@ -280,12 +286,6 @@
           "fresh": true
         },
         {
-          "name": "Ramin",
-          "qty": "",
-          "done": true,
-          "fresh": true
-        },
-        {
           "name": "Ranch powder",
           "qty": "",
           "done": true,
@@ -294,12 +294,6 @@
         {
           "done": true,
           "name": "Soy sauce",
-          "qty": "",
-          "fresh": false
-        },
-        {
-          "done": true,
-          "name": "Sweet onions",
           "qty": "",
           "fresh": false
         },
