@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27T23:16:02.059Z",
+  "updated": "2026-12-28T20:54:45.438Z",
   "stores": [
     {
       "items": [
@@ -35,6 +35,12 @@
       "items": [
         {
           "name": "Fiesta Blend Cheese",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "Hot dogs",
           "qty": "",
           "done": false,
           "fresh": true
@@ -182,12 +188,6 @@
           "qty": "",
           "done": true,
           "fresh": false
-        },
-        {
-          "name": "Hot dogs",
-          "qty": "",
-          "done": true,
-          "fresh": true
         },
         {
           "name": "Ibuprofen",
