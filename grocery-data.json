@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T20:42:06.513Z",
+  "updated": "2026-12-29T20:42:55.724Z",
   "stores": [
     {
       "items": [
@@ -35,12 +35,6 @@
       "items": [
         {
           "name": "Hot dogs",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Paper bowls",
           "qty": "",
           "done": false,
           "fresh": true
@@ -242,6 +236,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "Paper bowls",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Paper plates",
