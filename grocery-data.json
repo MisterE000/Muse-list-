@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T20:48:51.585Z",
+  "updated": "2026-12-29T20:48:56.646Z",
   "stores": [
     {
       "items": [
@@ -41,12 +41,6 @@
         },
         {
           "name": "Pita chips/crackers",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "RV toilet paper",
           "qty": "",
           "done": false,
           "fresh": true
@@ -296,6 +290,12 @@
           "qty": "",
           "done": true,
           "fresh": false
+        },
+        {
+          "name": "RV toilet paper",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "done": true,
