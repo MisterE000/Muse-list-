@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T20:48:56.646Z",
+  "updated": "2026-12-29T20:48:59.305Z",
   "stores": [
     {
       "items": [
@@ -41,12 +41,6 @@
         },
         {
           "name": "Pita chips/crackers",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Shredded cheese",
           "qty": "",
           "done": false,
           "fresh": true
@@ -293,6 +287,12 @@
         },
         {
           "name": "RV toilet paper",
+          "qty": "",
+          "done": true,
+          "fresh": true
+        },
+        {
+          "name": "Shredded cheese",
           "qty": "",
           "done": true,
           "fresh": true
