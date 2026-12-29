@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T20:42:55.724Z",
+  "updated": "2026-12-29T20:48:47.749Z",
   "stores": [
     {
       "items": [
@@ -41,12 +41,6 @@
         },
         {
           "name": "Pita chips/crackers",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
-        {
-          "name": "Ramen",
           "qty": "",
           "done": false,
           "fresh": true
@@ -287,6 +281,12 @@
         },
         {
           "name": "Pyure Stevia Sweetener",
+          "qty": "",
+          "done": true,
+          "fresh": true
+        },
+        {
+          "name": "Ramen",
           "qty": "",
           "done": true,
           "fresh": true
