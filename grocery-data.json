@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T20:51:32.163Z",
+  "updated": "2026-12-29T21:14:28.265Z",
   "stores": [
     {
       "items": [
@@ -34,32 +34,8 @@
     {
       "items": [
         {
-          "name": "Ground turkey",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "Salad",
-          "qty": "1 bag",
-          "fresh": false
-        },
-        {
           "done": false,
           "name": "Sweet onions",
-          "qty": "",
-          "fresh": false
-        },
-        {
-          "name": "Taco lettuce",
-          "qty": "",
-          "done": false,
-          "fresh": false
-        },
-        {
-          "done": false,
-          "name": "White American cheese",
           "qty": "",
           "fresh": false
         },
@@ -146,6 +122,12 @@
           "qty": "",
           "done": true,
           "fresh": true
+        },
+        {
+          "name": "Ground turkey",
+          "qty": "",
+          "done": true,
+          "fresh": false
         },
         {
           "name": "Ham/turkey",
@@ -292,6 +274,12 @@
           "fresh": true
         },
         {
+          "done": true,
+          "name": "Salad",
+          "qty": "1 bag",
+          "fresh": false
+        },
+        {
           "name": "Shredded cheese",
           "qty": "",
           "done": true,
@@ -304,9 +292,21 @@
           "fresh": false
         },
         {
+          "name": "Taco lettuce",
+          "qty": "",
+          "done": true,
+          "fresh": false
+        },
+        {
           "name": "Water bottles",
           "qty": "",
           "done": true,
+          "fresh": false
+        },
+        {
+          "done": true,
+          "name": "White American cheese",
+          "qty": "",
           "fresh": false
         },
         {
