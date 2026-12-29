@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T20:37:30.942Z",
+  "updated": "2026-12-29T20:42:03.046Z",
   "stores": [
     {
       "items": [
@@ -33,12 +33,6 @@
     },
     {
       "items": [
-        {
-          "name": "Fiesta Blend Cheese",
-          "qty": "",
-          "done": false,
-          "fresh": true
-        },
         {
           "name": "Hooch",
           "qty": "",
@@ -194,6 +188,12 @@
           "name": "Eggs",
           "qty": "",
           "fresh": false
+        },
+        {
+          "name": "Fiesta Blend Cheese",
+          "qty": "",
+          "done": true,
+          "fresh": true
         },
         {
           "name": "Ham/turkey",
