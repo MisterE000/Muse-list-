@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-23T22:08:01.389Z",
+  "updated": "2027-01-01T21:55:54.704Z",
   "stores": [
     {
       "store": "Top 3 — While Traveling",
@@ -192,6 +192,12 @@
         },
         {
           "name": "Toaster is broken",
+          "qty": "",
+          "done": false,
+          "fresh": true
+        },
+        {
+          "name": "cut my RV desk corner so it can swing farther.",
           "qty": "",
           "done": false,
           "fresh": true
