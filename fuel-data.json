@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T21:33:54.158Z",
+  "updated": "2027-01-01T20:01:16.570Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1380,6 +1380,16 @@
       "price": 0,
       "notes": "D&f Natchez state park campground ",
       "isNote": true,
+      "isTripEnd": false
+    },
+    {
+      "id": "emydabphf2to",
+      "date": "2027-01-01",
+      "odometer": 30707,
+      "gallons": 34.713,
+      "price": 97.16,
+      "notes": "",
+      "isNote": false,
       "isTripEnd": false
     }
   ]
