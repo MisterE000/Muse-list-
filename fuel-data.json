@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T20:01:16.570Z",
+  "updated": "2027-01-02T17:26:35.735Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1388,6 +1388,16 @@
       "odometer": 30707,
       "gallons": 34.713,
       "price": 97.16,
+      "notes": "",
+      "isNote": false,
+      "isTripEnd": false
+    },
+    {
+      "id": "emyep1ffa51t",
+      "date": "2027-01-02",
+      "odometer": 30946,
+      "gallons": 20.617,
+      "price": 56.26,
       "notes": "",
       "isNote": false,
       "isTripEnd": false
