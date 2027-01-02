@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-02T17:26:35.735Z",
+  "updated": "2027-01-02T17:31:29.233Z",
   "entries": [
     {
       "id": "seed-2026-12-07-27492",
@@ -1400,7 +1400,7 @@
       "price": 56.26,
       "notes": "",
       "isNote": false,
-      "isTripEnd": false
+      "isTripEnd": true
     }
   ]
 }
